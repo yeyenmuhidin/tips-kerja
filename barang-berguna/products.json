@@ -2,6 +2,76 @@
   "panduan": "Ganti nilai 'link' di setiap produk dengan link affiliate Shopee kamu. Jangan hapus tanda kutip. Biarkan id, nama, ikon, warna, dan deskripsi kecuali kamu ingin mengubahnya. Contoh link: https://s.shopee.co.id/xxxx Kolom 'harga' hanya diisi angka rupiah dari data halaman Shopee (bukan tebakan). Kalau kosong, kartu menampilkan 'Cek harga'. Tandai paling banyak 4 produk dengan pilihan: true untuk 'Produk Pilihan Minggu Ini'.",
   "produk": [
     {
+      "id": "ironhoof-288v-alat-cuci-motor-mobil",
+      "nama": "IRONHOOF 288V Alat Cuci Motor Mobil Jet Cleaner",
+      "ikon": "🛵",
+      "warna": "#F3D9C8",
+      "kategori": "otomotif",
+      "deskripsi": "Alat cuci motor dan mobil IRONHOOF 288V jenis jet cleaner. Cek daya, isi paket, dan kecocokan selang di Shopee sebelum beli.",
+      "link": "https://s.shopee.co.id/9Kjz2iwMJ5",
+      "image": "https://down-id.img.susercontent.com/file/id-11134207-7rbk9-m945tsqx9avy27"
+    },
+    {
+      "id": "sepatu-sneakers-wanita-putih",
+      "nama": "Sepatu Sneakers Wanita Putih Casual",
+      "ikon": "👟",
+      "warna": "#F3D9C8",
+      "kategori": "sepatu-kerja",
+      "deskripsi": "Sepatu sneakers wanita putih, model fashion casual. Cek ukuran, bahan, dan foto asli di Shopee sebelum beli.",
+      "link": "https://s.shopee.co.id/LpAKDgBed",
+      "image": "https://down-id.img.susercontent.com/file/id-11134207-7rbkc-m7j5s1qnktgnd2"
+    },
+    {
+      "id": "tas-ransel-corduroy-notbadclub",
+      "nama": "Tas Ransel Corduroy Notbadclub Unisex",
+      "ikon": "🎒",
+      "warna": "#FBE0B8",
+      "kategori": "tas-ransel",
+      "deskripsi": "Tas ransel unisex bahan corduroy merek Notbadclub, motif graffiti. Cek ukuran, resleting, dan foto di Shopee sebelum beli.",
+      "link": "https://s.shopee.co.id/1BOHJvqihM",
+      "image": "https://down-id.img.susercontent.com/file/id-11134207-822wu-mndt7jj10d8g25"
+    },
+    {
+      "id": "sehatku-teh-jahe-sereh-kunyit-lemon",
+      "nama": "Sehatku Teh Jahe Sereh Kunyit Lemon",
+      "ikon": "✨",
+      "warna": "#F6E6EE",
+      "kategori": "perawatan",
+      "deskripsi": "Teh herbal Sehatku racikan jahe, sereh, kunyit, dan lemon. Cek isi kemasan, cara seduh, dan komposisi di Shopee sebelum beli.",
+      "link": "https://s.shopee.co.id/6L6NTVDmAi",
+      "image": "https://down-id.img.susercontent.com/file/id-11134207-81ztj-mfpp2ts0ujuw25"
+    },
+    {
+      "id": "speaker-soundbar-laptop-pc-portable",
+      "nama": "Speaker Soundbar Laptop PC Portable",
+      "ikon": "🔊",
+      "warna": "#E6D9F5",
+      "kategori": "elektronik",
+      "deskripsi": "Soundbar mini portable untuk laptop, PC, atau gaming. Cek koneksi, daya, dan ukuran di Shopee sebelum beli.",
+      "link": "https://s.shopee.co.id/BVk8DUKmr",
+      "image": "https://down-id.img.susercontent.com/file/7043cfbb922943ae320b5f00ae2d6710"
+    },
+    {
+      "id": "kaos-pria-hitam-motif-angka-oversize",
+      "nama": "Kaos Pria Hitam Motif Angka Oversize",
+      "ikon": "👕",
+      "warna": "#E8EEF6",
+      "kategori": "pakaian-harian",
+      "deskripsi": "Kaos pria hitam oversize motif angka 27, 28, dan 92, model olahraga. Cek ukuran, bahan, dan foto di Shopee sebelum beli.",
+      "link": "https://s.shopee.co.id/7pvBGMdwiI",
+      "image": "https://down-id.img.susercontent.com/file/sg-11134201-823ox-moxuk6rnur5sd8"
+    },
+    {
+      "id": "sandal-teplek-perempuan-motif-arelot",
+      "nama": "Sandal Teplek Perempuan Motif Arelot",
+      "ikon": "🩴",
+      "warna": "#F8DCC8",
+      "kategori": "sandal-rumah",
+      "deskripsi": "Sandal teplek perempuan motif arelot. Cek ukuran, bahan, dan foto asli di Shopee sebelum beli.",
+      "link": "https://s.shopee.co.id/7KyufSx2oK",
+      "image": "https://down-id.img.susercontent.com/file/id-11134207-7ras9-m2xnyp4x6jrl78"
+    },
+    {
       "id": "mmflight-ayunan-bayi-otomatis",
       "nama": "Mmflight Ayunan Bayi Otomatis Elektrik Lipat",
       "ikon": "🧸",
