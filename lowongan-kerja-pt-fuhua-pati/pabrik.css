@@ -46,3 +46,43 @@
 @media (min-width:40rem){ .toc ol { columns:2; } }
 .toc a { color:var(--teal-deep); }
 .article-card h1 + .lede { margin-block-start:.9rem; }
+
+.map-embed, .foto-jalan, .foto-slot { margin-block: 1rem 1.25rem; }
+.map-frame {
+  position: relative;
+  border-radius: 1rem;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  aspect-ratio: 16 / 9;
+  background: #e8eef3;
+}
+.map-frame iframe {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  border: 0;
+}
+figure.map-embed, figure.foto-jalan { margin-inline: 0; }
+figure.map-embed figcaption,
+figure.foto-jalan figcaption,
+.foto-slot p {
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+  margin-block: 0.5rem 0;
+}
+.foto-jalan img {
+  inline-size: 100%;
+  block-size: auto;
+  border-radius: 1rem;
+  display: block;
+  border: 1px solid var(--line);
+}
+.foto-slot {
+  border: 2px dashed color-mix(in srgb, var(--teal) 50%, transparent);
+  border-radius: 1rem;
+  padding: 1.15rem 1rem;
+  background: color-mix(in srgb, #ccfbf1 40%, #fff);
+  text-align: center;
+}
+.foto-slot p { margin: 0; }
