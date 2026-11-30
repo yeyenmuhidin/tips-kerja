@@ -602,14 +602,8 @@ h2 {
 
 .product-grid {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 1rem;
-}
-
-@media (min-width: 26.25rem) {
-  .product-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
 }
 
 @media (min-width: 64rem) {
@@ -624,6 +618,7 @@ h2 {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
+
 
 .card {
   container-type: inline-size;
@@ -664,6 +659,7 @@ h2 {
 
 .media {
   width: 100%;
+  height: auto;
   aspect-ratio: 4 / 3;
   object-fit: cover;
   object-position: center;
@@ -695,6 +691,11 @@ h2 {
   font-size: 1.05rem;
   font-weight: 700;
   letter-spacing: -0.03em;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
 }
 
 .card > p,
@@ -1069,5 +1070,78 @@ h2 {
 
   .btn-fav:hover {
     transform: none;
+  }
+}
+
+/* Compact 2-column cards on phones and tablets */
+@media (max-width: 63.99rem) {
+  .card .media {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .card-badge {
+    top: 0.4rem;
+    left: 0.4rem;
+    padding: 0.15rem 0.45rem;
+    font-size: 0.62rem;
+  }
+
+  .btn-fav {
+    top: 0.35rem;
+    right: 0.35rem;
+    width: 2.4rem;
+    height: 2.4rem;
+  }
+
+  .card-cat {
+    margin: 0.5rem 0.6rem 0;
+    padding: 0.12rem 0.45rem;
+    font-size: 0.62rem;
+  }
+
+  .card h3 {
+    margin: 0.4rem 0.6rem 0;
+    font-size: 0.86rem;
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+  }
+
+  .card .card-desc {
+    display: none;
+  }
+
+  .card footer {
+    gap: 0.35rem;
+    margin-top: 0.45rem;
+    padding: 0 0.6rem 0.7rem;
+  }
+
+  .card .price {
+    font-size: 0.95rem;
+  }
+
+  .card .price-cek {
+    font-size: 0.9rem;
+  }
+
+  .card .price-note {
+    font-size: 0.65rem;
+  }
+
+  .card-actions {
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+
+  .card .btn {
+    flex: 1 1 auto;
+    width: 100%;
+    min-block-size: 2.5rem;
+    padding: 0.4rem 0.55rem;
+    font-size: 0.78rem;
   }
 }
