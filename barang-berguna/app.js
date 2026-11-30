@@ -268,6 +268,7 @@
   const categoryRoot = document.getElementById("daftar-kategori");
   const searchForm = document.getElementById("form-cari");
   const searchInput = document.getElementById("cari-produk");
+  const searchClear = document.getElementById("btn-hapus-cari");
   const resultCount = document.getElementById("hasil-cari");
 
   const shopOptions = {
@@ -346,7 +347,7 @@
   const renderShop = () => {
     const visible = filteredItems();
     if (productTitle) productTitle.textContent = state.favoritesOnly ? "Favorit saya" : "Semua rekomendasi";
-    if (featuredSection) featuredSection.hidden = state.favoritesOnly;
+    if (featuredSection) featuredSection.hidden = state.favoritesOnly || Boolean(state.query.trim());
     if (visible.length === 0) {
       if (state.favoritesOnly && favorites.size === 0) {
         shopRoot.innerHTML = `<div class="empty-favorit" role="status">
@@ -356,7 +357,10 @@
       } else if (state.favoritesOnly) {
         shopRoot.innerHTML = `<p class="error" role="status">Tidak ada favorit yang cocok. Coba kata lain atau pilih kategori Semua.</p>`;
       } else {
-        shopRoot.innerHTML = `<p class="error" role="status">Tidak ada produk yang cocok. Coba kata lain atau pilih kategori Semua.</p>`;
+        shopRoot.innerHTML = `<div class="empty-search" role="status">
+          <p class="empty-search-title">Produk tidak ditemukan</p>
+          <p>Coba kata lain atau pilih kategori Semua.</p>
+        </div>`;
       }
     } else {
       renderList(shopRoot, visible, shopOptions);
@@ -454,22 +458,44 @@
     toggleFavorite(btn.getAttribute("data-fav-id"));
   });
 
+  const syncSearchClear = () => {
+    if (!searchClear || !searchInput) return;
+    searchClear.hidden = searchInput.value.trim().length === 0;
+  };
+
+  const applySearch = (scrollToResults) => {
+    state.query = searchInput ? searchInput.value : "";
+    syncSearchClear();
+    renderShop();
+    if (!scrollToResults) return;
+    const products = document.getElementById("produk");
+    if (products) products.scrollIntoView({ behavior: scrollBehavior(), block: "start" });
+  };
+
   if (searchForm) {
     searchForm.addEventListener("submit", (event) => {
       event.preventDefault();
-      state.query = searchInput ? searchInput.value : "";
-      renderShop();
-      const products = document.getElementById("produk");
-      if (products) products.scrollIntoView({ behavior: scrollBehavior(), block: "start" });
+      applySearch(true);
     });
   }
 
   if (searchInput) {
     searchInput.addEventListener("input", () => {
-      state.query = searchInput.value;
-      renderShop();
+      applySearch(false);
     });
   }
+
+  if (searchClear) {
+    searchClear.addEventListener("click", () => {
+      if (searchInput) {
+        searchInput.value = "";
+        searchInput.focus();
+      }
+      applySearch(false);
+    });
+  }
+
+  syncSearchClear();
 
   loadJson("products.json")
     .then((data) => {
