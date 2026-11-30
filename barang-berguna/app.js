@@ -497,15 +497,21 @@
 
   syncSearchClear();
 
+  const applyProducts = (data) => {
+    state.items = Array.isArray(data.produk) ? data.produk : [];
+    renderFeatured();
+    renderShop();
+  };
+
   loadJson("products.json")
-    .then((data) => {
-      state.items = Array.isArray(data.produk) ? data.produk : [];
-      renderFeatured();
-      renderShop();
-    })
+    .then(applyProducts)
     .catch(() => {
       const message = `<p class="error">${escapeHtml(shopOptions.errorMessage)}</p>`;
       shopRoot.innerHTML = message;
       if (featuredRoot) featuredRoot.innerHTML = message;
     });
+
+  window.BarangBerguna = {
+    refreshProducts: () => loadJson("products.json").then(applyProducts)
+  };
 })();

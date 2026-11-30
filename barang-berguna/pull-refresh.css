@@ -1,0 +1,117 @@
+/* Pull-to-refresh for Barang Berguna. Brand tokens come from styles.css. */
+
+html {
+  overscroll-behavior-y: none;
+}
+
+#bb-ptr-fx {
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 8;
+  background: #fff6f1;
+}
+
+#bb-ptr-fx canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#bb-ptr-film {
+  z-index: 2;
+}
+
+.bb-ptr-hand {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 168px;
+  height: 230px;
+  margin-left: -84px;
+  transform: translate3d(0, -240px, 0);
+  transform-origin: 50% 0;
+  z-index: 1;
+  filter: drop-shadow(0 8px 10px rgb(194 65 12 / 0.16));
+}
+
+.bb-ptr-hand svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+#bb-ptr-sheet {
+  position: relative;
+  z-index: 1;
+  background: var(--paper, #fff6f1);
+}
+
+.bb-ptr-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 1.5rem;
+  transform: translateX(-50%) translateY(0.7rem);
+  background: var(--footer, #2a1612);
+  color: var(--footer-text, #f7e7df);
+  border-radius: 999px;
+  padding: 0.55rem 1.05rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 30;
+  box-shadow: 0 10px 28px rgb(42 22 18 / 0.28);
+  transition: opacity 0.28s ease, transform 0.28s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.bb-ptr-toast.is-on {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+.bb-ptr-btn {
+  flex: none;
+  order: 3;
+  width: 2.75rem;
+  height: 2.75rem;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  margin-inline-start: 0.15rem;
+  border: 0;
+  background: transparent;
+  border-radius: 999px;
+  color: var(--ink, #1c1410);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+@media (max-width: 40rem) {
+  .bb-ptr-btn {
+    order: 0;
+    margin-inline-start: auto;
+  }
+}
+
+.bb-ptr-btn:hover {
+  background: rgb(194 65 12 / 0.08);
+  color: var(--orange-deep, #9a2f12);
+}
+
+.bb-ptr-btn svg {
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bb-ptr-toast {
+    transition: opacity 0.15s linear;
+  }
+}
