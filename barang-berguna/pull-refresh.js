@@ -355,6 +355,11 @@
     return api.refreshProducts();
   }
 
+  function resizeHeroBirds() {
+    const api = window.__heroBirds;
+    if (api && typeof api.resize === "function") api.resize();
+  }
+
   function holdAt(rawPx) {
     cancelAnimationFrame(st.raf);
     st.mode = "dragging";
@@ -380,6 +385,7 @@
     st.dragging = false;
     st.willRefresh = false;
     draw();
+    resizeHeroBirds();
   }
 
   function springStep(x, v, target, k, c, dt) {
@@ -407,6 +413,7 @@
       st.handY = HAND_HIDDEN;
       st.mode = "idle";
       draw();
+      resizeHeroBirds();
       if (pending) doRefreshAndToast();
       return;
     }
@@ -436,6 +443,7 @@
       st.handY = HAND_HIDDEN;
       st.mode = "idle";
       draw();
+      resizeHeroBirds();
       if (pending) doRefreshAndToast();
       return;
     }

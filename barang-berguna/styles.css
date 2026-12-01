@@ -225,6 +225,19 @@ nav a:hover {
     linear-gradient(145deg, #f0783f 0%, #ee4d2d 42%, #c2410c 100%);
 }
 
+.hero-vanta {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.hero-vanta canvas {
+  pointer-events: none !important;
+  display: block;
+}
+
 .hero-fun {
   position: absolute;
   inset: 0;
