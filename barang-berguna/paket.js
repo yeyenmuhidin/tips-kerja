@@ -136,6 +136,10 @@
         .map((item) => {
           const name = escapeHtml(item.nama || "Produk");
           const href = escapeHtml(String(item.link).trim());
+          const rawCat = String(item.kategori || "").trim();
+          const catLabel = (window.BarangBerguna && typeof window.BarangBerguna.categoryLabel === "function")
+            ? window.BarangBerguna.categoryLabel(rawCat)
+            : rawCat;
           const price = hasPrice(item)
             ? `<p class="price">${escapeHtml(formatRupiah(item.harga))}</p>`
             : `<p class="price price-cek">Cek harga</p>`;
@@ -146,7 +150,7 @@
               ${price}
               <p class="price-note">harga bisa berubah</p>
             </div>
-            <a class="btn" href="${href}" target="_blank" rel="${SHOPEE_REL}">
+            <a class="btn" href="${href}" target="_blank" rel="${SHOPEE_REL}" data-source="paket" data-item-id="${escapeHtml(item.id || "")}" data-item-name="${name}" data-item-category="${escapeHtml(catLabel || rawCat)}">
               Lihat di Shopee${ARROW}
               <span class="visually-hidden">: ${name}</span>
             </a>

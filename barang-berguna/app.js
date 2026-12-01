@@ -57,6 +57,14 @@
     return value.startsWith("http://") || value.startsWith("https://");
   };
 
+  const isRenderableProduct = (item) => {
+    if (!item || item.hidden === true) return false;
+    const link = String(item.link || "").trim();
+    if (!isFilled(link)) return false;
+    if (link.includes("ISI-LINK-AFFILIATE")) return false;
+    return true;
+  };
+
   const isLocalImage = (value) => {
     const image = String(value || "").trim();
     if (!image) return false;
@@ -211,7 +219,7 @@
         <footer>
           ${price}
           <div class="card-actions">
-            <a class="btn${filled ? "" : " is-pending"}" href="${href}"${rel}${target}>
+            <a class="btn${filled ? "" : " is-pending"}" href="${href}"${rel}${target} data-source="${escapeHtml(options.source || "card")}" data-item-id="${escapeHtml(item.id || "")}" data-item-name="${name}" data-item-category="${escapeHtml(categoryLabel(kategori) || kategori || "")}">
               ${escapeHtml(options.buttonLabel)}${arrow}
               <span class="visually-hidden">: ${name}${pendingLabel}</span>
             </a>
@@ -255,6 +263,7 @@
     cekHarga: false,
     shareWa: false,
     featured: false,
+    source: "digital",
     rel: "noopener noreferrer",
     placeholderLink: "#",
     emptyMessage: "Daftar produk digital masih kosong. Isi file lynk.json.",
@@ -277,6 +286,7 @@
     cekHarga: true,
     shareWa: true,
     featured: false,
+    source: "card",
     rel: "sponsored nofollow noopener noreferrer",
     placeholderLink: "#ISI-LINK-AFFILIATE",
     emptyMessage: "Daftar produk masih kosong. Isi file products.json.",
@@ -498,7 +508,8 @@
   syncSearchClear();
 
   const applyProducts = (data) => {
-    state.items = Array.isArray(data.produk) ? data.produk : [];
+    const all = Array.isArray(data.produk) ? data.produk : [];
+    state.items = all.filter(isRenderableProduct);
     renderFeatured();
     renderShop();
     if (window.BarangBergunaPaket && typeof window.BarangBergunaPaket.render === "function") {
@@ -516,6 +527,7 @@
 
   window.BarangBerguna = {
     refreshProducts: () => loadJson("products.json").then(applyProducts),
-    getProducts: () => state.items
+    getProducts: () => state.items,
+    categoryLabel
   };
 })();
