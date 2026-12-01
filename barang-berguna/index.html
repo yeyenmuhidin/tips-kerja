@@ -10,6 +10,7 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="artikel/artikel.css">
+    <link rel="stylesheet" href="paket.css">
     <link rel="stylesheet" href="pull-refresh.css">
     <meta property="og:title" content="Barang Berguna — Rekomendasi untuk Pekerja Pabrik &amp; Keluarga">
     <meta property="og:description" content="Rekomendasi barang berguna untuk pekerja pabrik dan keluarga. Setiap tombol mengarah ke Shopee.">
@@ -38,6 +39,7 @@
             <li><a href="digital.html">Digital</a></li>
             <li><a href="artikel/">Artikel</a></li>
             <li><a href="#pilihan">Pilihan</a></li>
+            <li><a href="#paket">Paket</a></li>
             <li><a href="#produk">Produk</a></li>
             <li><a href="#tentang">Tentang</a></li>
           </ul>
@@ -156,6 +158,22 @@
         </div>
       </section>
 
+
+      <section id="paket" class="paket-section" aria-labelledby="judul-paket">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id="judul-paket">Paket Hemat</h2>
+            <p>Kumpulan barang per kebutuhan, supaya tidak perlu cari satu-satu. Setiap barang punya tombol ke Shopee. Totalnya perkiraan, harga bisa berubah di Shopee.</p>
+          </div>
+          <div id="daftar-paket" class="paket-grid">
+            <p class="loading">Memuat paket hemat…</p>
+          </div>
+          <noscript>
+            <p class="error">Aktifkan JavaScript untuk melihat paket hemat, atau buka file <code>paket.json</code>.</p>
+          </noscript>
+        </div>
+      </section>
+
       <section id="produk" class="products" aria-labelledby="judul-produk">
         <div class="wrap">
           <div class="section-head">
@@ -242,7 +260,24 @@
       </div>
     </footer>
 
+
+    <dialog id="dialog-paket" class="paket-dialog" aria-labelledby="dialog-paket-judul">
+      <div class="paket-dialog-head">
+        <h2 id="dialog-paket-judul">Paket Hemat</h2>
+        <button type="button" class="paket-dialog-close" aria-label="Tutup paket">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+            <path d="M6.4 6.4 17.6 17.6M17.6 6.4 6.4 17.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <p id="dialog-paket-desc"></p>
+      <ul id="dialog-paket-items" class="paket-item-list"></ul>
+      <p id="dialog-paket-total"></p>
+    </dialog>
+
+
     <script src="app.js" defer></script>
+    <script src="paket.js" defer></script>
     <script src="pull-refresh.js" defer></script>
     <script src="hero-birds.js" defer></script>
   </body>

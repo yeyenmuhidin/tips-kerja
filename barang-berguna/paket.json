@@ -1,0 +1,86 @@
+{
+  "paket": [
+    {
+      "id": "anak-kos",
+      "nama": "Paket Anak Kos",
+      "deskripsi": "Perlengkapan dasar untuk kamar kos: selimut, handuk, kotak makan, alat bersih-bersih, dan kipas portabel.",
+      "ikon": "🏠",
+      "produk": [
+        "selimut-bulu-halus-140x200",
+        "handuk-mandi-dewasa-cotton",
+        "kotak-makan-bento-1650ml-4-sekat",
+        "sabun-cuci-piring-1-liter",
+        "kain-lap-microfiber-30x30",
+        "liangwe-kipas-angin-20000"
+      ]
+    },
+    {
+      "id": "dapur-baru",
+      "nama": "Paket Dapur Baru",
+      "deskripsi": "Alat masak yang sering terpakai saat mulai dapur sendiri: penanak nasi, set panci, spatula, pemotong, piring, dan dispenser air.",
+      "ikon": "🍳",
+      "produk": [
+        "penanak-nasi-mini-12l",
+        "panci-set-teflon-3-pcs",
+        "spatula-set-silikon-5in1",
+        "alat-pemotong-sayuran-7in1",
+        "piring-melamin-6-pcs-23cm",
+        "goto-civa-dispenser-air-elektrik"
+      ]
+    },
+    {
+      "id": "rumah-rapi",
+      "nama": "Paket Rumah Rapi",
+      "deskripsi": "Biar rumah lebih rapi dan nyaman: lap, handuk, selimut, jam dinding, setrika, dan lampu tenaga surya.",
+      "ikon": "🧹",
+      "produk": [
+        "kain-lap-microfiber-30x30",
+        "handuk-mandi-dewasa-cotton",
+        "selimut-bulu-halus-140x200",
+        "jam-dinding-ukir-home-sweet-home",
+        "maspion-setrika-listrik",
+        "lampu-tenaga-surya-outdoor"
+      ]
+    },
+    {
+      "id": "outfit-harian",
+      "nama": "Paket Outfit Harian",
+      "deskripsi": "Pakaian nyaman untuk kerja, rumah, dan pergi: kaos, setelan kulot, kemeja batik, tas, jaket, dan payung lipat.",
+      "ikon": "👕",
+      "produk": [
+        "kaos-oversize-wanita-kupu-kupu",
+        "setelan-stripe-one-set-kulot-salur",
+        "batik-wanita-kenongo-kemeja-tosca",
+        "tas-selempang-wanita-rinjani",
+        "zirdigo-jaket-zipper-polos-hitam",
+        "payung-lipat-mini-anti-uv"
+      ]
+    },
+    {
+      "id": "gadget-hemat",
+      "nama": "Paket Gadget Hemat",
+      "deskripsi": "Perlengkapan HP sehari-hari: headset, powerbank, charger, stand holder, dan speaker kecil.",
+      "ikon": "📱",
+      "produk": [
+        "headset-tws-inpods-i12-macaron",
+        "liangwe-powerbank-50000",
+        "niumo-x9-gan-charger-30w",
+        "zoniq-stand-holder-hp-lipat",
+        "speaker-bluetooth-mini-portable"
+      ]
+    },
+    {
+      "id": "bekal-kerja",
+      "nama": "Paket Bekal Kerja",
+      "deskripsi": "Yang sering dibawa ke pabrik atau kerja: kotak bekal, payung, powerbank, headset, dan jaket.",
+      "ikon": "🍱",
+      "produk": [
+        "kotak-bekal-stainless-2-tingkat",
+        "payung-lipat-mini-anti-uv",
+        "liangwe-powerbank-50000",
+        "headset-tws-inpods-i12-macaron",
+        "zirdigo-jaket-zipper-polos-hitam"
+      ]
+    }
+  ]
+}

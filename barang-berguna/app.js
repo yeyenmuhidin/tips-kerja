@@ -501,6 +501,9 @@
     state.items = Array.isArray(data.produk) ? data.produk : [];
     renderFeatured();
     renderShop();
+    if (window.BarangBergunaPaket && typeof window.BarangBergunaPaket.render === "function") {
+      window.BarangBergunaPaket.render(state.items);
+    }
   };
 
   loadJson("products.json")
@@ -512,6 +515,7 @@
     });
 
   window.BarangBerguna = {
-    refreshProducts: () => loadJson("products.json").then(applyProducts)
+    refreshProducts: () => loadJson("products.json").then(applyProducts),
+    getProducts: () => state.items
   };
 })();
