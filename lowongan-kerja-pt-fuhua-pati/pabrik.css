@@ -86,3 +86,49 @@ figure.foto-jalan figcaption,
   text-align: center;
 }
 .foto-slot p { margin: 0; }
+
+/* Kotak rekomendasi afiliasi — netral, tanpa merek toko */
+.rec-box { margin-block: 1.25rem 1.6rem; }
+.rec-box > p { margin-block: .4rem .85rem; }
+.rec-item {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr;
+  box-shadow: 0 6px 18px color-mix(in srgb, var(--ink) 6%, transparent);
+}
+.rec-item img {
+  inline-size: 100%;
+  block-size: 12rem;
+  object-fit: cover;
+  background: #eee;
+  display: block;
+}
+.rec-body {
+  padding: .9rem 1rem 1.05rem;
+  display: grid;
+  gap: .5rem;
+  align-content: start;
+}
+.rec-body h3 {
+  margin: 0 !important;
+  font-size: 1.05rem;
+  line-height: 1.35;
+  font-weight: 600;
+}
+.rec-body p { margin: 0 !important; font-size: .92rem; color: var(--ink-soft) !important; }
+.rec-body .btn {
+  justify-self: start;
+  min-block-size: 44px;
+  padding: .7rem 1.15rem;
+  display: inline-flex;
+  align-items: center;
+}
+.rec-note { font-size: .82rem !important; }
+.rec-note a { color: var(--ink-soft); text-decoration: underline; text-underline-offset: 2px; }
+@media (min-width: 36rem) {
+  .rec-item { grid-template-columns: 10.5rem 1fr; align-items: stretch; }
+  .rec-item img { block-size: 100%; min-block-size: 10.5rem; }
+}
