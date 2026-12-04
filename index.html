@@ -2,6 +2,7 @@
 <html lang="id">
 <head>
   <meta charset="utf-8">
+  <meta name="robots" content="noindex">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tips Kerja &amp; CV — Panduan CV, Lamar Kerja, dan Website Usaha</title>
   <meta name="description" content="Artikel praktis membuat CV, surat lamaran, interview, dan website UMKM, plus template siap pakai dan jasa website dari Yeyen Muhidin di Pati, Jawa Tengah.">
@@ -9,7 +10,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-  <meta name="theme-color" content="#1d4ed8">
+  <meta name="theme-color" content="#f4efe6">
   <meta name="author" content="Yeyen Muhidin">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="id_ID">
@@ -24,6 +25,8 @@
   <meta name="twitter:title" content="Tips Kerja &amp; CV — Panduan CV, Lamar Kerja, dan Website Usaha">
   <meta name="twitter:description" content="Artikel praktis membuat CV, surat lamaran, interview, dan website UMKM, plus template siap pakai dan jasa website dari Yeyen Muhidin di Pati, Jawa Tengah.">
   <meta name="twitter:image" content="https://yeyenmuhidin.github.io/tips-kerja/img/og-default.png">
+  <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
   <script defer src="js/nav.js"></script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-C25Q0B5VDX"></script>
@@ -33,10 +36,11 @@
   <a class="skip-link" href="#utama">Lewati ke isi</a>
   <header class="site-header">
     <div class="header-inner">
-      <a class="site-logo" href="index.html">
-        <img src="img/logo.svg" width="293" height="64" alt="Tips Kerja &amp; CV">
+      <a class="site-logo" href="index.html" aria-label="Tips Kerja &amp; CV, beranda">
+        <span class="logo-mark" aria-hidden="true">TK</span>
+        <span class="logo-word">Tips Kerja <span>&amp; CV</span></span>
       </a>
-      <a class="header-search" href="artikel/index.html#cari">
+      <a class="header-search" href="artikel/index.html#cari" aria-label="Cari artikel">
         <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" fill="none"><circle cx="8" cy="8" r="5.25" stroke="currentColor" stroke-width="1.8"/><path d="M12.2 12.2 15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
         <span class="header-search-label">Cari</span>
       </a>
@@ -49,131 +53,85 @@
         <li><a href="index.html" aria-current="page">Beranda</a></li>
         <li><a href="artikel/index.html">Artikel</a></li>
         <li><a href="generator-surat-lamaran.html">Buat Surat</a></li>
-        <li><a href="toko.html">Toko</a></li>
-        <li><a href="jasa.html">Jasa Website</a></li>
-        <li><a href="tentang.html">Tentang</a></li>
+        <li><a href="toko.html">Produk</a></li>
+        <li><a href="jasa.html">Jasa</a></li>
+        <li><a href="barang-berguna/index.html">Barang Berguna</a></li>
         <li><a href="semua-link.html">Link</a></li>
         </ul>
       </nav>
     </div>
   </header>
   <main id="utama">
-    <section class="hero">
-      <div class="hero-inner">
-        <p class="eyebrow">Dari Pati, Jawa Tengah</p>
-        <h1>Panduan praktis cari kerja, bikin CV, dan website usaha</h1>
-        <p>Artikel yang bisa langsung dipakai, template siap unduh, dan jasa halaman web yang jujur—tanpa janji berlebihan.</p>
-        <p class="hero-actions">
-          <a class="btn btn-light" href="artikel/index.html">Baca artikel</a>
-          <a class="btn btn-ghost" href="toko.html">Lihat toko</a>
-        </p>
+    <section class="home-hero" aria-labelledby="judul">
+      <div class="wrap">
+        <div>
+          <h1 id="judul">Lamar kerja lebih siap, usaha tampil rapi</h1>
+          <p class="lede">Panduan CV dan lamaran, plus jasa website dari Pati.</p>
+          <p class="hero-actions">
+            <a class="btn btn-primary" href="artikel/index.html">Baca panduan</a>
+            <a class="btn btn-outline" href="jasa.html">Pesan jasa website</a>
+          </p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <img class="a1" src="img/home/cv.webp" width="720" height="720" alt="" fetchpriority="high">
+          <img class="a2" src="img/home/feed-ig.webp" width="720" height="720" alt="" fetchpriority="high">
+          <img class="a3" src="img/home/kalender-2027.webp" width="720" height="720" alt="" fetchpriority="high">
+        </div>
       </div>
     </section>
 
-
-    <section class="section section-tint-sky" aria-labelledby="buat-surat">
+    <section class="section" aria-labelledby="panduan">
       <div class="wrap">
         <div class="section-head">
-          <h2 id="buat-surat">Buat surat lamaran di peramban</h2>
-          <p>Isi nama, pendidikan, dan posisi, lalu surat formalnya langsung tersusun. Datanya tidak dikirim ke mana pun.</p>
+          <h2 id="panduan">Panduan yang bisa langsung dipakai</h2>
+          <p>Ditulis dengan bahasa biasa, untuk pelamar pabrik, minimarket, dan fresh graduate.</p>
         </div>
-        <p class="btn-row">
+        <div class="split">
+          <article class="feature-article">
+            <span class="tag">CV</span>
+            <h3><a href="artikel/cara-membuat-cv-yang-dilirik-hrd.html">Cara Membuat CV yang Dilirik HRD</a></h3>
+            <p>Rapi, jujur, dan cocok dengan lowongan yang kamu lamar.</p>
+            <p class="meta" style="color:var(--on-night-soft)"><time datetime="2026-11-10">10 November 2026</time></p>
+          </article>
+          <div>
+            <ul class="article-list">
+              <li><a href="artikel/cara-mengisi-formulir-lamaran-kerja.html"><strong>Cara Mengisi Formulir Lamaran Kerja</strong><span>21 November 2026</span></a></li>
+              <li><a href="artikel/dokumen-yang-perlu-disiapkan-untuk-melamar-kerja-pabrik.html"><strong>Dokumen yang Perlu Disiapkan untuk Melamar Kerja Pabrik</strong><span>21 November 2026</span></a></li>
+              <li><a href="artikel/tips-interview-kerja-di-pabrik-untuk-pemula.html"><strong>Tips Interview Kerja di Pabrik untuk Pemula</strong><span>21 November 2026</span></a></li>
+              <li><a href="artikel/contoh-surat-lamaran-kerja-yang-baik.html"><strong>Contoh Surat Lamaran Kerja yang Baik</strong><span>12 November 2026</span></a></li>
+            </ul>
+            <a class="more-link" href="artikel/index.html">Lihat semua 13 artikel &rarr;</a>
+          </div>
+        </div>
+        <div class="tool-row">
+          <div>
+            <h3>Buat surat lamaran di peramban</h3>
+            <p>Isi nama, pendidikan, dan posisi, surat formal langsung tersusun. Datamu tidak dikirim ke mana pun.</p>
+          </div>
           <a class="btn btn-primary" href="generator-surat-lamaran.html">Buka generator surat</a>
-          <a class="btn btn-outline" href="artikel/index.html#cari">Cari artikel</a>
-        </p>
+        </div>
       </div>
     </section>
 
-    <section class="section section-tint-teal" aria-labelledby="artikel-terbaru">
+    <section class="section" aria-labelledby="jasa-judul">
       <div class="wrap">
         <div class="section-head">
-          <h2 id="artikel-terbaru">Artikel terbaru</h2>
-          <p>Panduan langkah demi langkah, ditulis dengan bahasa biasa, tanpa angka atau kutipan yang mengada-ada.</p>
+          <h2 id="jasa-judul">Website dan desain untuk usahamu</h2>
+          <p>Dikerjakan langsung oleh Yeyen. Pesan lewat Fiverr, harga mengikuti paket di sana.</p>
         </div>
-                <div class="card-grid cols-3">
-        <article class="card">
-          <span class="tag tag-lilac">Lamaran</span>
-          <a class="title" href="artikel/cara-mengisi-formulir-lamaran-kerja.html">Cara Mengisi Formulir Lamaran Kerja</a>
-          <p>Cara mengisi formulir lamaran kerja dengan rapi dan jujur: data diri, pendidikan, pengalaman, plus kesalahan yang sering membuat berkas terlihat ceroboh.</p>
-          <p class="meta"><time datetime="2026-11-21">21 November 2026</time></p>
-        </article>
-        <article class="card">
-          <span class="tag tag-lilac">Lamaran</span>
-          <a class="title" href="artikel/contoh-surat-lamaran-kerja-untuk-minimarket.html">Contoh Surat Lamaran Kerja untuk Minimarket</a>
-          <p>Contoh surat lamaran kerja untuk posisi pramuniaga atau kasir minimarket, lengkap dengan kerangka, placeholder, dan cara menyesuaikannya. Bukan lowongan resmi.</p>
-          <p class="meta"><time datetime="2026-11-21">21 November 2026</time></p>
-        </article>
-        <article class="card">
-          <span class="tag tag-lilac">Lamaran</span>
-          <a class="title" href="artikel/dokumen-yang-perlu-disiapkan-untuk-melamar-kerja-pabrik.html">Dokumen yang Perlu Disiapkan untuk Melamar Kerja Pabrik</a>
-          <p>Daftar dokumen yang sering diminta saat melamar kerja pabrik, cara merapikan fotokopi dan file, plus hal yang perlu dicek sebelum datang atau mengirim berkas.</p>
-          <p class="meta"><time datetime="2026-11-21">21 November 2026</time></p>
-        </article>
-        <article class="card">
-          <span class="tag tag">CV</span>
-          <a class="title" href="artikel/contoh-cv-lulusan-smk-yang-menarik-hrd.html">Contoh CV Lulusan SMK yang Menarik HRD</a>
-          <p>CV lulusan SMK bisa menonjolkan praktik, PKL, dan keahlian jurusan, asal susunannya rapi, jujur, dan relevan dengan lowongan.</p>
-          <p class="meta"><time datetime="2026-11-21">21 November 2026</time></p>
-        </article>
-        <article class="card">
-          <span class="tag tag-lilac">Lamaran</span>
-          <a class="title" href="artikel/contoh-surat-lamaran-kerja-operator-produksi.html">Contoh Surat Lamaran Kerja Operator Produksi</a>
-          <p>Contoh surat lamaran untuk posisi operator produksi, lengkap dengan kerangka, placeholder data, dan tips menyesuaikannya dengan lowongan pabrik.</p>
-          <p class="meta"><time datetime="2026-11-21">21 November 2026</time></p>
-        </article>
-        <article class="card">
-          <span class="tag tag-sky">Interview</span>
-          <a class="title" href="artikel/tips-interview-kerja-di-pabrik-untuk-pemula.html">Tips Interview Kerja di Pabrik untuk Pemula</a>
-          <p>Persiapan interview kerja di pabrik untuk pelamar baru: dokumen, sikap, pertanyaan umum, tes, dan hal yang perlu dihindari.</p>
-          <p class="meta"><time datetime="2026-11-21">21 November 2026</time></p>
-        </article>
-        <article class="card">
-          <span class="tag tag-lilac">Lamaran</span>
-          <a class="title" href="artikel/cara-membuat-surat-lamaran-kerja-pabrik.html">Cara Membuat Surat Lamaran Kerja Pabrik + Contoh Lengkap</a>
-          <p>Langkah demi langkah membuat surat lamaran kerja pabrik, plus contoh untuk lulusan SMA/SMK, operator berpengalaman, email, dan WhatsApp.</p>
-          <p class="meta"><time datetime="2026-11-21">21 November 2026</time></p>
-        </article>
-        <article class="card">
-          <span class="tag tag-lilac">Website UMKM</span>
-          <a class="title" href="artikel/cara-bikin-website-untuk-umkm-tanpa-ribet.html">Cara Bikin Website untuk UMKM Tanpa Ribet</a>
-          <p>Website usaha tidak harus rumit. Yang penting pembeli mudah paham produkmu, percaya, dan tahu cara memesan.</p>
-          <p class="meta"><time datetime="2026-11-20">20 November 2026</time></p>
-        </article>
-        <article class="card">
-          <span class="tag tag">CV</span>
-          <a class="title" href="artikel/kesalahan-cv-yang-sering-bikin-ditolak.html">Kesalahan CV yang Sering Bikin Ditolak</a>
-          <p>Banyak CV ditolak bukan karena pelamar tidak mampu, melainkan karena CV sulit dibaca, kurang jelas, atau tidak sesuai permintaan lowongan.</p>
-          <p class="meta"><time datetime="2026-11-18">18 November 2026</time></p>
-        </article>
-        <article class="card">
-          <span class="tag tag-peach">Email</span>
-          <a class="title" href="artikel/cara-melamar-kerja-lewat-email.html">Cara Melamar Kerja Lewat Email</a>
-          <p>Email lamaran yang rapi membantu HRD menemukan CV kamu. Subjek, isi, dan nama file sama pentingnya dengan isi CV-nya.</p>
-          <p class="meta"><time datetime="2026-11-16">16 November 2026</time></p>
-        </article>
-        <article class="card">
-          <span class="tag tag-sky">Interview</span>
-          <a class="title" href="artikel/tips-lolos-interview-kerja-pertama.html">Tips Lolos Interview Kerja Pertama</a>
-          <p>Interview pertama sering terasa menegangkan. Persiapan yang sederhana justru lebih menolong daripada menghafal jawaban panjang.</p>
-          <p class="meta"><time datetime="2026-11-14">14 November 2026</time></p>
-        </article>
-        <article class="card">
-          <span class="tag tag-lilac">Lamaran</span>
-          <a class="title" href="artikel/contoh-surat-lamaran-kerja-yang-baik.html">Contoh Surat Lamaran Kerja yang Baik</a>
-          <p>Surat lamaran tidak perlu panjang. Yang dibutuhkan adalah perihal yang jelas, alasan melamar, dan ajakan singkat untuk wawancara.</p>
-          <p class="meta"><time datetime="2026-11-12">12 November 2026</time></p>
-        </article>
-        <article class="card">
-          <span class="tag tag">CV</span>
-          <a class="title" href="artikel/cara-membuat-cv-yang-dilirik-hrd.html">Cara Membuat CV yang Dilirik HRD</a>
-          <p>CV yang rapi tidak harus mewah. Yang penting mudah dibaca, jujur, dan cocok dengan lowongan yang kamu lamar.</p>
-          <p class="meta"><time datetime="2026-11-10">10 November 2026</time></p>
-        </article>
+        <ul class="services">
+          <li class="service"><span class="service-num" aria-hidden="true">1</span><h3>Landing page</h3><p>Satu halaman yang jelas untuk memperkenalkan usaha atau penawaranmu.</p></li>
+          <li class="service"><span class="service-num" aria-hidden="true">2</span><h3>Website usaha</h3><p>Beberapa halaman: beranda, produk atau jasa, tentang, dan cara pesan.</p></li>
+          <li class="service"><span class="service-num" aria-hidden="true">3</span><h3>Desain untuk UMKM</h3><p>Feed Instagram dan promo yang seragam, supaya etalasemu rapi.</p></li>
+        </ul>
+        <div class="demo-strip">
+          <a href="https://yeyenmuhidin.github.io/Arun-tulis-demo/"><img src="img/demo-aruna.webp" width="1280" height="800" alt="Contoh desain situs butik batik Aruna Tulis" loading="lazy"><span>Aruna Tulis<small>Contoh desain, bukan klien</small></span></a>
+          <a href="https://yeyenmuhidin732.wixsite.com/sarira-skin"><img src="img/demo-sarira.webp" width="1280" height="800" alt="Contoh desain situs perawatan kulit Sarira Skin" loading="lazy"><span>Sarira Skin<small>Contoh desain, bukan klien</small></span></a>
         </div>
-        <p class="btn-row" style="margin-block-start:1.4rem">
-          <a class="btn btn-outline" href="artikel/index.html">Semua artikel</a>
+        <p class="btn-row" style="margin-block-start:1.75rem">
+          <a class="btn btn-primary" href="https://www.fiverr.com/yeyenmuhidin/design-a-responsive-landing-page-or-business-website">Pesan di Fiverr</a>
+          <a class="btn btn-outline" href="jasa.html">Rincian jasa</a>
         </p>
-        <div class="ad-slot" data-slot="beranda-setelah-artikel" aria-hidden="true"></div>
       </div>
     </section>
 
@@ -181,44 +139,61 @@
       <div class="wrap">
         <div class="section-head">
           <h2 id="produk-siap">Template siap pakai</h2>
-          <p>Produk digital di Lynk.id, mulai dari Rp15.000. Isi tetap perlu kamu sesuaikan sendiri.</p>
+          <p>Produk digital mulai Rp5.000. Unduh, ganti isinya, pakai.</p>
         </div>
-        <div class="product-grid">
-          <a class="product-card" href="https://lynk.id/yeyenmuhidin/jvrp8dp8ykk1">
-            <strong>Paket Template CV</strong>
-            <p class="price">Rp15.000</p>
-            <p>Delapan template CV plus tiga surat lamaran, format Word dan PDF, tinggal ganti nama dan data.</p>
-          </a>
-          <a class="product-card" href="https://lynk.id/yeyenmuhidin/zp8yrr80pxzr">
-            <strong>Template Undangan Pernikahan</strong>
-            <p class="price">Rp20.000</p>
-            <p>Template undangan pernikahan digital yang bisa disesuaikan dengan nama, tanggal, dan detail acara.</p>
-          </a>
-          <a class="product-card" href="https://lynk.id/yeyenmuhidin/oxzvznngoknp">
-            <strong>Template Website Portofolio</strong>
-            <p class="price">Rp20.000</p>
-            <p>Template website portofolio untuk menampilkan karya, jasa, atau profil profesional.</p>
-          </a>
-          <a class="product-card" href="https://lynk.id/yeyenmuhidin/4kq0zqzmmnm2">
-            <strong>Paket Template Feed Instagram UMKM</strong>
-            <p class="price">Rp20.000</p>
-            <p>Template umpan Instagram agar etalase jualan terlihat lebih rapi, serasi, dan mudah dipakai ulang.</p>
-          </a>
-        </div>
-        <p class="btn-row" style="margin-block-start:1.4rem">
-          <a class="btn btn-outline" href="toko.html">Ke halaman toko</a>
-          <a class="btn btn-outline" href="https://lynk.id/yeyenmuhidin">Toko Lynk.id</a>
+        <ul class="shelf">
+          <li><a href="https://lynk.id/yeyenmuhidin/jvrp8dp8ykk1"><img src="img/home/cv.webp" width="720" height="720" alt="Sampul Paket 8 Template CV dan 3 Surat Lamaran" loading="lazy"><strong>8 Template CV + 3 Surat Lamaran</strong><span>Rp15.000</span></a></li>
+          <li><a href="https://lynk.id/yeyenmuhidin/55kw9kmqm02z"><img src="img/home/promo-umkm.webp" width="720" height="720" alt="Sampul 20 Template Promo UMKM" loading="lazy"><strong>20 Template Promo UMKM</strong><span>Rp25.000</span></a></li>
+          <li><a href="https://lynk.id/yeyenmuhidin/4kq0zqzmmnm2"><img src="img/home/feed-ig.webp" width="720" height="720" alt="Sampul Paket Template Feed Instagram UMKM" loading="lazy"><strong>Template Feed Instagram UMKM</strong><span>Rp20.000</span></a></li>
+          <li><a href="https://lynk.id/yeyenmuhidin/171xwkde3ym8"><img src="img/home/kalender-2027.webp" width="720" height="720" alt="Sampul Kalender 2027 siap cetak" loading="lazy"><strong>Kalender 2027 siap cetak</strong><span>Rp5.000</span></a></li>
+        </ul>
+        <p class="also">
+          <span>Beli di:</span>
+          <a href="https://lynk.id/yeyenmuhidin">Lynk.id</a>
+          <a href="https://yeyenmu.gumroad.com">Gumroad (printable bahasa Inggris)</a>
+          <a href="https://yeyenmuhidin.linkreator.id/product/digital/5797">Linkreator</a>
+          <a href="toko.html">Semua produk</a>
         </p>
       </div>
     </section>
 
-    <section class="section cta-band" aria-labelledby="jasa-cta">
+    <section class="section bb-band" aria-labelledby="bb-judul">
       <div class="wrap">
-        <h2 id="jasa-cta">Butuh website untuk usaha atau jasa kamu?</h2>
-        <p>Yeyen merancang halaman yang rapi di ponsel, dengan isi yang kamu siapkan. Paket dan harga terkini ada di Fiverr. Contoh yang ditampilkan adalah demo konsep, bukan klaim klien tertentu.</p>
+        <div class="section-head">
+          <h2 id="bb-judul">Barang Berguna</h2>
+          <p>Rekomendasi barang murah yang berguna. Pilihan diperbarui, checkout di Shopee.</p>
+        </div>
+        <ul class="shelf">
+          <li><a href="barang-berguna/index.html"><img src="barang-berguna/img/payung-lipat.webp" width="400" height="400" alt="Payung lipat UV" loading="lazy"><strong>Payung lipat</strong></a></li>
+          <li><a href="barang-berguna/index.html"><img src="barang-berguna/img/kipas-mini.webp" width="400" height="400" alt="Kipas mini genggam" loading="lazy"><strong>Kipas mini</strong></a></li>
+          <li><a href="barang-berguna/index.html"><img src="barang-berguna/img/panci-steamer-2-susun.webp" width="400" height="400" alt="Panci steamer 2 susun" loading="lazy"><strong>Panci steamer</strong></a></li>
+          <li><a class="shelf-more" href="barang-berguna/index.html"><strong>Lihat semua</strong><span>Buka Barang Berguna</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="link-judul">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="link-judul">Semua yang kubuat, di satu tempat</h2>
+          <p>Situs, game, toko, dan profil freelance ada di halaman link.</p>
+        </div>
+        <p class="btn-row"><a class="btn btn-outline" href="semua-link.html">Buka halaman link</a></p>
+        <div class="link-tiles">
+          <a href="https://yeyenmuhidin.github.io/petualangan-nusantara/"><strong>Petualangan Nusantara</strong><span>Game buatan sendiri</span></a>
+          <a href="https://yeyenmuhidin.github.io/desa-koin/"><strong>Desa Koin</strong><span>Game buatan sendiri</span></a>
+          <a href="https://yeyenmuhidin.github.io/Portofolio/"><strong>Portofolio Yeyen</strong><span>Karya dan profil</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-band" aria-labelledby="cta-judul">
+      <div class="wrap">
+        <h2 id="cta-judul">Butuh website atau desain untuk usahamu?</h2>
+        <p>Ceritakan kebutuhanmu lewat Fiverr. Contoh di atas adalah demo konsep, bukan klaim klien tertentu.</p>
         <p class="btn-row">
-          <a class="btn btn-light" href="jasa.html">Lihat jasa website</a>
-          <a class="btn btn-ghost" href="https://www.fiverr.com/yeyenmuhidin/design-a-responsive-landing-page-or-business-website">Buka di Fiverr</a>
+          <a class="btn btn-light" href="https://www.fiverr.com/yeyenmuhidin/design-a-responsive-landing-page-or-business-website">Pesan di Fiverr</a>
+          <a class="btn btn-ghost" href="kontak.html">Cara menghubungi</a>
         </p>
       </div>
     </section>
@@ -227,35 +202,33 @@
     <div class="wrap footer-grid">
       <div>
         <h2>Tips Kerja &amp; CV</h2>
-        <p>Panduan praktis cari kerja, merapikan CV, dan membuat website usaha. Dikelola Yeyen Muhidin dari Pati, Jawa Tengah.</p>
+        <p>Panduan cari kerja, CV, dan website usaha. Dikelola Yeyen Muhidin dari Pati, Jawa Tengah.</p>
         <p>Hubungi lewat <a href="https://lynk.id/yeyenmuhidin">toko Lynk.id</a> atau <a href="https://www.fiverr.com/yeyenmuhidin/design-a-responsive-landing-page-or-business-website">Fiverr</a>. Tidak ada nomor telepon atau alamat kantor di situs ini.</p>
       </div>
       <div>
-        <h2>Menu</h2>
+        <h2>Jelajahi</h2>
         <ul>
-          <li><a href="index.html">Beranda</a></li>
           <li><a href="artikel/index.html">Artikel</a></li>
           <li><a href="generator-surat-lamaran.html">Buat surat lamaran</a></li>
-          <li><a href="toko.html">Toko</a></li>
-          <li><a href="jasa.html">Jasa website</a></li>
-          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="toko.html">Produk digital</a></li>
+          <li><a href="jasa.html">Jasa website dan desain</a></li>
+          <li><a href="barang-berguna/index.html">Barang Berguna</a></li>
           <li><a href="semua-link.html">Semua link</a></li>
-          <li><a href="kontak.html">Kontak</a></li>
-          <li><a href="kebijakan-privasi.html">Kebijakan privasi</a></li>
         </ul>
       </div>
       <div>
-        <h2>Produk &amp; jasa</h2>
+        <h2>Situs</h2>
         <ul>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+          <li><a href="kebijakan-privasi.html">Kebijakan privasi</a></li>
           <li><a href="https://lynk.id/yeyenmuhidin">Toko Lynk.id</a></li>
-          <li><a href="https://lynk.id/yeyenmuhidin/jvrp8dp8ykk1">Paket template CV</a></li>
-          <li><a href="https://lynk.id/yeyenmuhidin/4kq0zqzmmnm2">Template feed IG UMKM</a></li>
-          <li><a href="https://www.fiverr.com/yeyenmuhidin/design-a-responsive-landing-page-or-business-website">Jasa website di Fiverr</a></li>
+          <li><a href="https://yeyenmu.gumroad.com">Gumroad</a></li>
         </ul>
       </div>
     </div>
     <div class="wrap copyright">
-      <p>&copy; 2026 Yeyen Muhidin. Artikel ini bantuan praktis, bukan jaminan diterima kerja atau langsung dapat pelanggan. <a href="kontak.html">Kontak</a> · <a href="kebijakan-privasi.html">Kebijakan privasi</a>.</p>
+      <p>&copy; 2026 Yeyen Muhidin. Isi situs ini bantuan praktis, bukan jaminan diterima kerja atau langsung dapat pelanggan.</p>
     </div>
   </footer>
 </body>
