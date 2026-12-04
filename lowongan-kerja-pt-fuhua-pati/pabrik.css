@@ -2,8 +2,8 @@
 .updated { display:flex; flex-wrap:wrap; gap:.4rem .9rem; align-items:center; }
 .badge { display:inline-flex; width:fit-content; padding:.18rem .65rem; border-radius:999px; font-size:.78rem; font-weight:700; line-height:1.5; }
 .badge-build { background:#ffedd5; color:#9a3412; }
-.badge-run { background:#ccfbf1; color:#115e59; }
-.badge-plan { background:#ede9fe; color:#5b21b6; }
+.badge-run { background:var(--ok-wash); color:var(--ok-ink); }
+.badge-plan { background:var(--tint); color:var(--ink-soft); }
 .badge-unk { background:#fee2e2; color:#991b1b; }
 .fokus { border:2px solid color-mix(in srgb, var(--teal) 55%, transparent); border-radius:1.1rem; padding:1.1rem 1.15rem 1.2rem; background:var(--paper-warm); margin-block:1rem 1.5rem; }
 .fokus h2 { margin-block-start:.2rem !important; }
@@ -34,8 +34,8 @@
 .pitem strong { font-size:1rem; line-height:1.35; }
 .pitem p { margin:0 !important; font-size:.92rem; color:var(--ink-soft) !important; }
 .pitem .btn { padding:.6rem 1rem; font-size:.95rem; }
-.disclosure { font-size:.9rem; color:var(--ink-soft); background:#f1f5f9; border-radius:.7rem; padding:.6rem .8rem; }
-.lynk { display:grid; gap:.9rem; grid-template-columns:1fr; align-items:center; background:linear-gradient(135deg,#ccfbf1,#ede9fe 60%,#ffedd5); border-radius:1rem; padding:1rem; margin-block:1rem; }
+.disclosure { font-size:.9rem; color:var(--ink-soft); background:var(--tint); border-radius:.7rem; padding:.6rem .8rem; }
+.lynk { display:grid; gap:.9rem; grid-template-columns:1fr; align-items:center; background:var(--surface); border:1px solid var(--line); border-radius:1rem; padding:1rem; margin-block:1rem; }
 .lynk img { inline-size:100%; max-inline-size:14rem; border-radius:.8rem; }
 @media (min-width:36rem){ .lynk { grid-template-columns:12rem 1fr; } }
 .lynk h3 { margin-block:0 .3rem !important; }
@@ -82,7 +82,7 @@ figure.foto-jalan figcaption,
   border: 2px dashed color-mix(in srgb, var(--teal) 50%, transparent);
   border-radius: 1rem;
   padding: 1.15rem 1rem;
-  background: color-mix(in srgb, #ccfbf1 40%, #fff);
+  background: var(--surface);
   text-align: center;
 }
 .foto-slot p { margin: 0; }

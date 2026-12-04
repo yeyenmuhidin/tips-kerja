@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" role="img" aria-label="Kalender 2027 siap cetak">
+  <rect width="720" height="720" fill="#fbf8f2"/>
+  <rect x="36" y="36" width="648" height="648" rx="8" fill="none" stroke="#b03d10" stroke-width="4"/>
+  <text x="360" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#655c52">Kalender cetak Indonesia</text>
+  <text x="360" y="400" text-anchor="middle" font-family="Georgia, serif" font-size="140" font-weight="700" fill="#b03d10">2027</text>
+  <text x="360" y="500" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#1e1a16">Siap cetak A4 · Libur nasional</text>
+</svg>
