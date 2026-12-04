@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Warung Mbok Lasmi — Contoh website warung makan di Pati</title>
+  <meta name="description" content="Contoh tampilan website untuk warung makan di Pati. Menu, galeri, peta, dan tombol pesan WhatsApp. Bukan usaha sungguhan.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="https://images.pexels.com/photos/33633752/pexels-photo-33633752.jpeg?auto=compress&cs=tinysrgb&w=800" imagesrcset="https://images.pexels.com/photos/33633752/pexels-photo-33633752.jpeg?auto=compress&cs=tinysrgb&w=800 800w, https://images.pexels.com/photos/33633752/pexels-photo-33633752.jpeg?auto=compress&cs=tinysrgb&w=1600 1600w" imagesizes="(min-width: 64rem) 55vw, 100vw" fetchpriority="high">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.pexels.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="atas">
+  <a class="skip" href="#utama">Lewati ke isi</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#atas">
+        <span class="wordmark-name">Mbok Lasmi</span>
+        <span class="wordmark-meta">Warung makan <span class="badge">Contoh</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Utama">
+        <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+          <svg width="18" height="14" viewBox="0 0 18 14" aria-hidden="true" focusable="false">
+            <path fill="currentColor" d="M0 1h18v2H0zm0 5h18v2H0zm0 5h18v2H0z"/>
+          </svg>
+          <span>Menu</span>
+        </button>
+        <ul id="site-menu" class="site-menu" popover>
+          <li><a href="#menu">Daftar menu</a></li>
+          <li><a href="#galeri">Galeri</a></li>
+          <li><a href="#lokasi">Lokasi</a></li>
+          <li><a class="nav-wa" href="https://wa.me/?text=Halo%2C%20saya%20mau%20pesan%20dari%20Warung%20Mbok%20Lasmi." target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="utama">
+    <section class="hero" aria-labelledby="judul-hero">
+      <div class="hero-copy">
+        <h1 id="judul-hero">Nasi rames porsi rumahan</h1>
+        <p class="lede">Menu harian warung makan di Pati, pesan lewat WhatsApp.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://wa.me/?text=Halo%2C%20saya%20mau%20pesan%20dari%20Warung%20Mbok%20Lasmi." target="_blank" rel="noopener noreferrer">
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path fill="currentColor" d="M12 3a8 8 0 0 0-6.9 12.1L4 21l5.1-1.1A8 8 0 1 0 12 3zm0 2a6 6 0 1 1 0 12 6 6 0 0 1-3.3-.97l-.28-.17-2.32.5.5-2.25-.18-.3A6 6 0 0 1 12 5zm-2.2 3.2c-.2 0-.5.1-.7.4-.2.3-.8.8-.8 1.9s.8 2.2.9 2.3c.1.2 1.6 2.6 4 3.5 2 .8 2.4.6 2.8.6.4 0 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1l-1.5-.7c-.2-.1-.3-.1-.5.1l-.6.7c-.1.1-.3.2-.5.1s-1.1-.4-2.1-1.3c-.8-.7-1.3-1.5-1.5-1.8-.1-.2 0-.4.1-.5l.5-.6c.1-.2.2-.3.1-.5l-.7-1.6c-.2-.4-.4-.4-.6-.4z"/>
+            </svg>
+            Pesan via WhatsApp
+          </a>
+          <a class="btn btn-ghost" href="#menu">Lihat menu</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img
+          src="https://images.pexels.com/photos/33633752/pexels-photo-33633752.jpeg?auto=compress&cs=tinysrgb&w=800"
+          srcset="https://images.pexels.com/photos/33633752/pexels-photo-33633752.jpeg?auto=compress&cs=tinysrgb&w=800 800w, https://images.pexels.com/photos/33633752/pexels-photo-33633752.jpeg?auto=compress&cs=tinysrgb&w=1600 1600w"
+          sizes="(min-width: 64rem) 55vw, 100vw"
+          width="1600"
+          height="1066"
+          alt="Foto stok suasana warung makan di Indonesia, bukan foto warung ini."
+          fetchpriority="high"
+        >
+      </figure>
+    </section>
+
+    <section class="section" id="menu" aria-labelledby="judul-menu">
+      <div class="wrap">
+        <h2 id="judul-menu">Menu warung</h2>
+        <p class="intro">Harga di bawah ini contoh, nanti diganti sesuai daftar warung yang sebenarnya.</p>
+        <div class="menu-card">
+          <div class="menu-group">
+            <h3>Makanan</h3>
+            <ul class="menu-list">
+              <li><span class="name">Nasi rames</span><span class="dots" aria-hidden="true"></span><span class="price">Rp&nbsp;12.000</span></li>
+              <li><span class="name">Nasi pecel</span><span class="dots" aria-hidden="true"></span><span class="price">Rp&nbsp;10.000</span></li>
+              <li><span class="name">Ayam goreng</span><span class="dots" aria-hidden="true"></span><span class="price">Rp&nbsp;15.000</span></li>
+              <li><span class="name">Soto ayam</span><span class="dots" aria-hidden="true"></span><span class="price">Rp&nbsp;12.000</span></li>
+              <li><span class="name">Tempe mendoan</span><span class="dots" aria-hidden="true"></span><span class="price">Rp&nbsp;5.000</span></li>
+            </ul>
+          </div>
+          <div class="menu-group">
+            <h3>Minuman</h3>
+            <ul class="menu-list">
+              <li><span class="name">Es teh</span><span class="dots" aria-hidden="true"></span><span class="price">Rp&nbsp;4.000</span></li>
+              <li><span class="name">Es jeruk</span><span class="dots" aria-hidden="true"></span><span class="price">Rp&nbsp;5.000</span></li>
+              <li><span class="name">Teh hangat</span><span class="dots" aria-hidden="true"></span><span class="price">Rp&nbsp;3.000</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="galeri" aria-labelledby="judul-galeri">
+      <div class="wrap">
+        <h2 id="judul-galeri">Galeri masakan</h2>
+        <p class="intro">Foto stok untuk contoh tampilan. Foto warung sendiri dipasang setelah website dipesan.</p>
+        <div class="gallery-grid">
+          <figure class="span-2 tall">
+            <img src="https://images.pexels.com/photos/37249198/pexels-photo-37249198.jpeg?auto=compress&cs=tinysrgb&w=800" srcset="https://images.pexels.com/photos/37249198/pexels-photo-37249198.jpeg?auto=compress&cs=tinysrgb&w=800 800w, https://images.pexels.com/photos/37249198/pexels-photo-37249198.jpeg?auto=compress&cs=tinysrgb&w=1200 1200w" sizes="(min-width: 48rem) 34vw, 100vw" width="1200" height="1799" alt="Tempe mendoan dan teh di meja kayu, foto stok." loading="lazy">
+          </figure>
+          <figure class="wide">
+            <img src="https://images.pexels.com/photos/37320403/pexels-photo-37320403.jpeg?auto=compress&cs=tinysrgb&w=800" srcset="https://images.pexels.com/photos/37320403/pexels-photo-37320403.jpeg?auto=compress&cs=tinysrgb&w=800 800w, https://images.pexels.com/photos/37320403/pexels-photo-37320403.jpeg?auto=compress&cs=tinysrgb&w=1200 1200w" sizes="(min-width: 48rem) 50vw, 50vw" width="1200" height="800" alt="Piring nasi dengan lauk tempe dan sayur, foto stok." loading="lazy">
+          </figure>
+          <figure>
+            <img src="https://images.pexels.com/photos/37081083/pexels-photo-37081083.jpeg?auto=compress&cs=tinysrgb&w=800" srcset="https://images.pexels.com/photos/37081083/pexels-photo-37081083.jpeg?auto=compress&cs=tinysrgb&w=800 800w, https://images.pexels.com/photos/37081083/pexels-photo-37081083.jpeg?auto=compress&cs=tinysrgb&w=1200 1200w" sizes="(min-width: 48rem) 25vw, 50vw" width="1200" height="800" alt="Mangkuk soto ayam dengan kuah kuning, foto stok." loading="lazy">
+          </figure>
+          <figure>
+            <img src="https://images.pexels.com/photos/37106991/pexels-photo-37106991.jpeg?auto=compress&cs=tinysrgb&w=800" srcset="https://images.pexels.com/photos/37106991/pexels-photo-37106991.jpeg?auto=compress&cs=tinysrgb&w=800 800w, https://images.pexels.com/photos/37106991/pexels-photo-37106991.jpeg?auto=compress&cs=tinysrgb&w=1200 1200w" sizes="(min-width: 48rem) 25vw, 50vw" width="1200" height="800" alt="Nasi pecel dengan lalapan dan telur, foto stok." loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="lokasi" aria-labelledby="judul-lokasi">
+      <div class="wrap lokasi-grid">
+        <div class="peta">
+          <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <rect width="400" height="260" fill="#e8dcc8"/>
+            <g fill="none" stroke="#c9b59a" stroke-width="8">
+              <path d="M0 70h400M0 160h400M80 0v260M220 0v260M330 0v260"/>
+            </g>
+            <g fill="none" stroke="#ddd1bc" stroke-width="3">
+              <path d="M0 110h400M0 200h400M40 0v260M150 0v260M280 0v260"/>
+            </g>
+            <circle cx="220" cy="160" r="16" fill="#6a321c"/>
+            <circle cx="220" cy="160" r="7" fill="#f4e6d4"/>
+          </svg>
+          <p class="peta-caption">Pin Google Maps dipasang setelah alamat warung dikonfirmasi.</p>
+        </div>
+        <div class="lokasi-copy">
+          <h2 id="judul-lokasi">Lokasi dan pesanan</h2>
+          <address>Pati, Jawa Tengah</address>
+          <p>Alamat lengkap dan jam buka (contoh, Senin–Sabtu pukul 08.00–16.00) akan diisi milik warung. Pelanggan memesan lewat tombol WhatsApp, bukan lewat formulir.</p>
+          <p class="note">Nomor WhatsApp di tombol ini masih contoh, nanti diganti nomor warung.</p>
+          <a class="btn btn-primary" href="https://wa.me/?text=Halo%2C%20saya%20mau%20pesan%20dari%20Warung%20Mbok%20Lasmi." target="_blank" rel="noopener noreferrer">Pesan via WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Ini contoh website, bukan usaha sungguhan. Dibuat sebagai pratinjau jasa pembuatan website untuk UMKM di Pati.</p>
+      <p>Foto stok dari Pexels: Noval Gani, Umar ben, Teguh&nbsp;S, Tamba Budiarsana, dan Tiya&nbsp;Nh. Dipakai untuk contoh tampilan, bukan foto warung ini.</p>
+    </div>
+  </footer>
+  <script src="../nav.js" defer></script>
+</body>
+</html>
