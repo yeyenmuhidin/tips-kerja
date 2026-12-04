@@ -1,0 +1,112 @@
+/* Barang Berguna — tema hijau (pratinjau). Dimuat setelah styles.css. */
+:root {
+  --orange: #1d7347;
+  --orange-hot: #2a9a5e;
+  --orange-btn: #1d7347;
+  --orange-deep: #12512f;
+  --ink: #14201a;
+  --muted: #4a5a50;
+  --paper: #f3f8f2;
+  --paper-2: #dff0e2;
+  --line: #d6e7d9;
+  --footer: #0f2419;
+  --footer-text: #e3f1e6;
+  --shadow: 0 12px 32px rgb(16 60 36 / 0.09);
+  --shadow-hover: 0 18px 40px rgb(16 60 36 / 0.16);
+  --hj-mint: #c9ebd2;
+  --hj-sun: #ffd54a;
+  --hj-sun-ink: #3a2c00;
+}
+html, body { overflow-x: clip; }
+.sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+
+/* Header: logo, cari, menu */
+.hj-header { background: var(--card); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 30; }
+.hj-header-bar { display: grid; grid-template-columns: auto 1fr; gap: 12px 16px; align-items: center; padding-block: 12px; }
+.hj-header .logo { color: var(--orange); }
+.hj-search { grid-column: 1 / -1; margin: 0; }
+.hj-search .search-field { position: relative; }
+.hj-search-ico { position: absolute; inset-inline-start: 14px; top: 50%; translate: 0 -50%; color: var(--muted); pointer-events: none; }
+.hj-search input { width: 100%; min-height: 46px; padding-inline-start: 42px; border-radius: 999px; font-size: 16px; background: var(--paper); border: 1.5px solid var(--line); }
+.hj-nav { grid-column: 1 / -1; overflow-x: auto; scrollbar-width: none; }
+.hj-nav ul { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; }
+.hj-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 999px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 0.9375rem; white-space: nowrap; }
+.hj-nav a:hover { background: var(--paper-2); color: var(--orange-deep); }
+@media (min-width: 60rem) {
+  .hj-header-bar { grid-template-columns: auto minmax(16rem, 30rem) 1fr; }
+  .hj-search { grid-column: auto; }
+  .hj-nav { grid-column: auto; justify-self: end; }
+}
+
+/* Hero */
+.hj-hero { background: linear-gradient(180deg, var(--paper-2), var(--paper)); padding-block: 24px 32px; }
+.hj-hero-grid { display: grid; gap: 24px; align-items: center; }
+.hj-copy { order: 2; }
+.hj-hero h1, .hj-title { font-size: clamp(2rem, 1.4rem + 3vw, 3.5rem); line-height: 1.08; font-weight: 800; letter-spacing: -0.02em; margin: 0 0 12px; text-wrap: balance; color: var(--ink); }
+.hj-lede { font-size: 1.125rem; margin: 0 0 20px; color: var(--ink); max-width: 30ch; text-wrap: pretty; }
+.hj-cta { min-height: 48px; }
+.hj-slide[hidden] { display: none; }
+.hj-dots { display: flex; gap: 4px; margin-top: 20px; }
+.hj-dots button { width: 44px; height: 44px; border: 0; background: none; padding: 0; cursor: pointer; display: grid; place-items: center; }
+.hj-dots button::before { content: ""; width: 10px; height: 10px; border-radius: 999px; background: var(--hj-mint); transition: transform 150ms ease-out, background-color 150ms ease-out; }
+.hj-dots button[aria-selected="true"]::before { width: 28px; background: var(--orange); }
+.hj-disclosure { font-size: 13px; color: var(--muted); margin-top: 8px; max-width: 46ch; }
+
+.hj-visual { order: 1; position: relative; justify-self: center; width: min(78vw, 26rem); aspect-ratio: 4 / 5; }
+.hj-blob { position: absolute; inset: 8% 4% 0; border-radius: 48% 48% 2rem 2rem; background: var(--orange); }
+.hj-photo { position: absolute; inset: 0 10% 0; width: 80%; height: 100%; object-fit: cover; object-position: 50% 15%; border-radius: 2rem 2rem 2rem 2rem; box-shadow: var(--shadow-hover); }
+.hj-badge { position: absolute; top: 6%; inset-inline-end: -2%; display: grid; place-items: center; text-align: center; width: 7.5rem; height: 7.5rem; border-radius: 999px; background: var(--hj-sun); color: var(--hj-sun-ink); text-decoration: none; rotate: 8deg; box-shadow: 0 8px 20px rgb(60 45 0 / 0.25); padding: 12px; line-height: 1.15; }
+.hj-badge strong { font-size: 1.05rem; font-weight: 800; display: block; }
+.hj-badge span { font-size: 11px; font-weight: 600; }
+.hj-badge:hover { color: var(--hj-sun-ink); }
+.hj-float { position: absolute; width: 4.25rem; height: 4.25rem; border-radius: 1.25rem; background: var(--card); padding: 6px; box-shadow: 0 10px 24px rgb(16 60 36 / 0.22), inset 0 -3px 0 rgb(16 60 36 / 0.08); rotate: var(--r, 0deg); }
+.hj-float img { width: 100%; height: 100%; object-fit: cover; border-radius: 0.9rem; }
+.hj-float.f1 { top: 30%; inset-inline-start: -4%; --r: -8deg; }
+.hj-float.f2 { bottom: 10%; inset-inline-start: 0%; --r: 6deg; }
+.hj-float.f3 { bottom: 22%; inset-inline-end: -4%; --r: -6deg; }
+.hj-float.f4 { top: 2%; inset-inline-start: 8%; --r: 10deg; width: 3.5rem; height: 3.5rem; }
+@media (prefers-reduced-motion: no-preference) {
+  .hj-float { animation: hj-bob 5s ease-in-out infinite alternate; }
+  .hj-float.f2 { animation-delay: -1.2s; } .hj-float.f3 { animation-delay: -2.4s; } .hj-float.f4 { animation-delay: -3.6s; }
+  @keyframes hj-bob { to { transform: translateY(-8px); } }
+}
+
+.hj-trust { list-style: none; display: grid; gap: 8px; margin-top: 24px; padding-inline: 16px; }
+.hj-trust li { display: flex; gap: 12px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 1rem; padding: 12px 16px; font-size: 0.875rem; color: var(--muted); }
+.hj-trust svg { flex: none; color: var(--orange); }
+.hj-trust strong { display: block; color: var(--ink); font-size: 0.9375rem; }
+
+@media (min-width: 48rem) {
+  .hj-trust { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+}
+@media (min-width: 60rem) {
+  .hj-hero { padding-block: 48px 40px; }
+  .hj-hero-grid { grid-template-columns: 1.1fr 0.9fr; gap: 48px; min-height: 30rem; }
+  .hj-copy { order: 1; }
+  .hj-visual { order: 2; width: 26rem; }
+  .hj-float { width: 5rem; height: 5rem; }
+}
+
+/* Tombol Shopee tetap hijau situs, kategori aktif hijau */
+.photo-credit { font-size: 12px; opacity: 0.8; }
+
+/* perbaikan setelah cek layar */
+.hj-nav ul { flex-wrap: nowrap; justify-content: flex-start; width: max-content; }
+.hj-nav li { flex: none; }
+.btn.hj-cta { background: var(--orange); color: #fff; border-color: transparent; box-shadow: 0 8px 18px rgb(16 80 46 / 0.25); }
+.btn.hj-cta:hover { background: var(--orange-deep); color: #fff; }
+@media (max-width: 59.99rem) {
+  .hj-visual { width: min(76vw, 20rem); aspect-ratio: 1 / 1; }
+  .hj-photo { object-position: 50% 20%; }
+  .hj-badge { width: 6rem; height: 6rem; }
+  .hj-badge strong { font-size: 0.9rem; }
+  .hj-badge span { font-size: 10px; }
+  .hj-float { width: 3.5rem; height: 3.5rem; border-radius: 1rem; }
+  .hj-float.f4 { width: 3rem; height: 3rem; }
+  .hj-hero h1, .hj-title { font-size: 2rem; }
+  .hj-lede { font-size: 1rem; margin-bottom: 16px; }
+  .hj-cta { width: 100%; justify-content: center; }
+  .hj-dots { margin-top: 8px; }
+}
+.featured { background: linear-gradient(180deg, rgb(223 240 226 / 0.75), rgb(243 248 242 / 0.2) 70%, transparent); }
+.paket-section { background: linear-gradient(180deg, rgb(243 248 242 / 0.15), rgb(214 236 219 / 0.55) 40%, rgb(243 248 242 / 0.2)); }

@@ -4,7 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Rekomendasi barang berguna untuk pekerja pabrik dan keluarga. Setiap tombol mengarah ke Shopee. Halaman ini berisi link affiliate Shopee.">
-    <meta name="theme-color" content="#E03E1A">
+    <meta name="theme-color" content="#1f7a4d">
+    <meta name="robots" content="noindex"><!-- PREVIEW: hapus baris noindex saat terbit -->
     <title>Barang Berguna — Rekomendasi untuk Pekerja Pabrik &amp; Keluarga</title>
     <link rel="canonical" href="https://yeyenmuhidin.github.io/tips-kerja/barang-berguna/">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -12,6 +13,7 @@
     <link rel="stylesheet" href="artikel/artikel.css">
     <link rel="stylesheet" href="paket.css">
     <link rel="stylesheet" href="pull-refresh.css">
+    <link rel="stylesheet" href="hijau.css">
     <meta property="og:title" content="Barang Berguna — Rekomendasi untuk Pekerja Pabrik &amp; Keluarga">
     <meta property="og:description" content="Rekomendasi barang berguna untuk pekerja pabrik dan keluarga. Setiap tombol mengarah ke Shopee.">
     <meta property="og:type" content="website">
@@ -82,8 +84,8 @@
   <body>
     <a class="skip" href="#konten">Langsung ke isi</a>
 
-    <header class="site-header">
-      <div class="wrap header-bar">
+    <header class="site-header hj-header">
+      <div class="wrap hj-header-bar">
         <a class="logo" href="#konten">
           <svg class="logo-mark" viewBox="0 0 32 32" width="36" height="36" aria-hidden="true" focusable="false">
             <rect width="32" height="32" rx="8" fill="currentColor"/>
@@ -95,13 +97,25 @@
             <span>Rekomendasi Shopee</span>
           </span>
         </a>
-        <nav aria-label="Menu utama">
+        <form id="form-cari" class="search-box hj-search" role="search" action="#produk">
+          <label for="cari-produk" class="sr-only">Cari barang</label>
+          <div class="search-field">
+            <svg class="hj-search-ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <input type="search" id="cari-produk" name="q" placeholder="Cari barang… (misal: wajan, kaos)" autocomplete="off" enterkeyhint="search" aria-controls="daftar-produk">
+            <button type="button" id="btn-hapus-cari" class="search-clear" hidden aria-label="Hapus pencarian">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
+                <path d="M6.4 6.4 17.6 17.6M17.6 6.4 6.4 17.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </div>
+        </form>
+        <nav class="hj-nav" aria-label="Menu utama">
           <ul>
-            <li><a href="digital.html">Digital</a></li>
-            <li><a href="artikel/">Artikel</a></li>
             <li><a href="#pilihan">Pilihan</a></li>
             <li><a href="#paket">Paket</a></li>
             <li><a href="#produk">Produk</a></li>
+            <li><a href="digital.html">Digital</a></li>
+            <li><a href="artikel/">Artikel</a></li>
             <li><a href="#tentang">Tentang</a></li>
           </ul>
         </nav>
@@ -109,65 +123,62 @@
     </header>
 
     <main id="konten">
-      <section class="hero" aria-labelledby="judul-utama">
-        <div class="hero-vanta" id="hero-vanta" aria-hidden="true"></div>
-        <div class="hero-fun" aria-hidden="true">
-          <svg class="float-star star-a" viewBox="0 0 24 24" width="22" height="22"><path fill="#ffe082" d="M12 1.8 14.4 8l6.6.6-5 4.4 1.5 6.5L12 16.3 6.5 19.5 8 13 3 8.6 9.6 8z"/></svg>
-          <svg class="float-star star-b" viewBox="0 0 24 24" width="16" height="16"><path fill="#fff3c4" d="M12 1.8 14.4 8l6.6.6-5 4.4 1.5 6.5L12 16.3 6.5 19.5 8 13 3 8.6 9.6 8z"/></svg>
-          <svg class="float-star star-c" viewBox="0 0 24 24" width="18" height="18"><path fill="#ffe082" d="M12 1.8 14.4 8l6.6.6-5 4.4 1.5 6.5L12 16.3 6.5 19.5 8 13 3 8.6 9.6 8z"/></svg>
-          <svg class="float-bag bag-a" viewBox="0 0 48 48" width="36" height="36">
-            <rect x="10" y="16" width="28" height="24" rx="6" fill="#fff" opacity=".92"/>
-            <path d="M18 18v-3a6 6 0 0 1 12 0v3" fill="none" stroke="#c2410c" stroke-width="2.4" stroke-linecap="round"/>
-            <circle cx="19" cy="28" r="2" fill="#c2410c"/>
-            <circle cx="29" cy="28" r="2" fill="#c2410c"/>
-            <path d="M20 33c1.4 2 6.6 2 8 0" fill="none" stroke="#c2410c" stroke-width="1.8" stroke-linecap="round"/>
-          </svg>
-          <svg class="float-bag bag-b" viewBox="0 0 48 48" width="28" height="28">
-            <rect x="10" y="16" width="28" height="24" rx="6" fill="#ffd7a8"/>
-            <path d="M18 18v-3a6 6 0 0 1 12 0v3" fill="none" stroke="#9a2f12" stroke-width="2.4" stroke-linecap="round"/>
-            <circle cx="19" cy="28" r="1.8" fill="#9a2f12"/>
-            <circle cx="29" cy="28" r="1.8" fill="#9a2f12"/>
-            <path d="M20 33c1.4 2 6.6 2 8 0" fill="none" stroke="#9a2f12" stroke-width="1.8" stroke-linecap="round"/>
-          </svg>
-        </div>
-
-        <div class="wrap hero-grid">
-          <div class="hero-copy">
-            <p class="eyebrow">Pilihan untuk kerja &amp; rumah</p>
-            <h1 id="judul-utama">Barang Berguna, <em>Pilihan Hemat &amp; Bermanfaat</em></h1>
-            <p class="lede">Daftar singkat barang yang sering dibutuhkan di pabrik dan di rumah. Setiap tombol mengarah ke Shopee. Pilih sendiri yang cocok — saya tidak menjual barang di sini, dan tidak ada ulasan palsu.</p>
-            <div class="hero-actions hero-buttons">
-              <a class="btn btn-primary" href="#pilihan">Lihat Produk
-                <svg class="btn-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
-                  <path fill="currentColor" d="M3 8h8.2L8.1 4.9 9.2 3.8 13.9 8l-4.7 4.2-1.1-1.1L11.2 8H3z"/>
-                </svg>
-              </a>
-              <a class="btn btn-ghost" href="#produk">Semua rekomendasi</a>
-              <p class="disclosure">Link Shopee di halaman ini adalah affiliate; saya bisa dapat komisi tanpa biaya tambahan untukmu.</p>
+      <section class="hj-hero" aria-labelledby="judul-utama">
+        <div class="wrap hj-hero-grid">
+          <div class="hj-copy">
+            <div class="hj-slides" id="hj-slides">
+              <div class="hj-slide is-active" id="hj-slide-1" role="group" aria-roledescription="slide" aria-label="1 dari 3">
+                <h1 id="judul-utama">Barang berguna untuk kerja dan rumah</h1>
+                <p class="hj-lede">Rekomendasi Shopee pilihan. Harga dan promo cek langsung di Shopee.</p>
+                <a class="btn btn-primary hj-cta" href="#pilihan">Lihat produk pilihan</a>
+              </div>
+              <div class="hj-slide" id="hj-slide-2" role="group" aria-roledescription="slide" aria-label="2 dari 3" hidden>
+                <p class="hj-title">Paket hemat per kebutuhan</p>
+                <p class="hj-lede">Satu paket, semua barang yang dibutuhkan. Tidak perlu cari satu-satu.</p>
+                <a class="btn btn-primary hj-cta" href="#paket">Lihat paket hemat</a>
+              </div>
+              <div class="hj-slide" id="hj-slide-3" role="group" aria-roledescription="slide" aria-label="3 dari 3" hidden>
+                <p class="hj-title">Template &amp; file digital buatan sendiri</p>
+                <p class="hj-lede">Kalender, CV, undangan, dan template promo UMKM di Lynk.id.</p>
+                <a class="btn btn-primary hj-cta" href="digital.html">Lihat produk digital</a>
+              </div>
             </div>
+            <div class="hj-dots" role="tablist" aria-label="Pilih slide">
+              <button type="button" role="tab" aria-selected="true" aria-controls="hj-slide-1" aria-label="Slide 1"></button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="hj-slide-2" aria-label="Slide 2"></button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="hj-slide-3" aria-label="Slide 3"></button>
+            </div>
+            <p class="disclosure hj-disclosure">Link Shopee di halaman ini adalah affiliate; saya bisa dapat komisi tanpa biaya tambahan untukmu.</p>
           </div>
 
-          <div class="hero-mascot" aria-hidden="true">
-            <svg class="mascot" viewBox="0 0 220 250" width="220" height="250" focusable="false">
-              <ellipse cx="110" cy="232" rx="62" ry="10" fill="rgb(0 0 0 / 0.16)"/>
-              <path d="M78 74c0-22 14-40 32-40s32 18 32 40" fill="none" stroke="#7a2a12" stroke-width="10" stroke-linecap="round"/>
-              <rect x="46" y="78" width="128" height="132" rx="28" fill="#fff6ea"/>
-              <rect x="54" y="86" width="112" height="116" rx="22" fill="#ffeccf"/>
-              <circle cx="88" cy="138" r="8.5" fill="#2a1612"/>
-              <circle cx="132" cy="138" r="8.5" fill="#2a1612"/>
-              <circle cx="90.5" cy="135.5" r="3" fill="#fff"/>
-              <circle cx="134.5" cy="135.5" r="3" fill="#fff"/>
-              <ellipse cx="76" cy="152" rx="10" ry="6" fill="#ff8a7a" opacity=".9"/>
-              <ellipse cx="144" cy="152" rx="10" ry="6" fill="#ff8a7a" opacity=".9"/>
-              <path d="M98 166c8 10 24 10 32 0" fill="none" stroke="#9a2f12" stroke-width="5" stroke-linecap="round"/>
-              <circle cx="168" cy="100" r="14" fill="#ee4d2d"/>
-              <path d="M162 94l6 6 12-12" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-              <path class="mascot-arm" d="M46 150c-18 4-28 22-18 32 8 8 22 2 28-8" fill="#fff6ea" stroke="#c2410c" stroke-width="3"/>
-              <circle cx="28" cy="178" r="10" fill="#fff6ea" stroke="#c2410c" stroke-width="3"/>
-            </svg>
-            <p class="mascot-caption">Guna, si tas belanja</p>
+          <div class="hj-visual">
+            <div class="hj-blob" aria-hidden="true"></div>
+            <img class="hj-photo" src="https://images.pexels.com/photos/8788824/pexels-photo-8788824.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=560" srcset="https://images.pexels.com/photos/8788824/pexels-photo-8788824.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=560 560w, https://images.pexels.com/photos/8788824/pexels-photo-8788824.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000 1000w" sizes="(min-width: 60rem) 26rem, 70vw" width="560" height="840" alt="Perempuan tersenyum memegang ponsel dan tas belanja" fetchpriority="high">
+            <a class="hj-badge" href="#produk">
+              <strong>Promo harian</strong>
+              <span>Cek diskon hari ini di Shopee</span>
+            </a>
+            <a class="hj-float f1" href="#goojodoq-j237-headphones" aria-label="Headphones Bluetooth"><img src="https://down-id.img.susercontent.com/file/id-11134207-81ztp-mrr61f4st1c0b4" alt="" width="72" height="72" referrerpolicy="no-referrer"></a>
+            <a class="hj-float f2" href="#set-pisau-dapur-6in1" aria-label="Set pisau dapur"><img src="https://down-id.img.susercontent.com/file/sg-11134201-8257v-mrnbhx065jidc1" alt="" width="72" height="72" referrerpolicy="no-referrer"></a>
+            <a class="hj-float f3" href="#pashmina-kaos-rayon" aria-label="Pashmina kaos rayon"><img src="img/pashmina-kaos-rayon.webp" alt="" width="72" height="72"></a>
+            <a class="hj-float f4" href="#payung-lipat" aria-label="Payung lipat"><img src="img/payung-lipat.webp" alt="" width="72" height="72"></a>
           </div>
         </div>
+
+        <ul class="wrap hj-trust" aria-label="Kenapa belanja lewat sini">
+          <li>
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M12 3.5 14.6 9l5.9.6-4.4 4 1.3 5.9L12 16.5l-5.4 3 1.3-5.9-4.4-4L9.4 9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            <span><strong>Produk pilihan</strong> Dipilih untuk kerja dan rumah</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M4 12.5V5h7.5L20 13.5 13.5 20z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="8.5" cy="9" r="1.5" fill="currentColor"/></svg>
+            <span><strong>Promo harian</strong> Harga dan voucher cek langsung di Shopee</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5.5c0 4.2 3 7.8 7 9.5 4-1.7 7-5.3 7-9.5V6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m8.8 12 2.2 2.2 4.2-4.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span><strong>Checkout aman di Shopee</strong> Bayar di aplikasi Shopee, bukan di sini</span>
+          </li>
+        </ul>
       </section>
 
       <section class="categories" aria-labelledby="judul-kategori">
@@ -182,17 +193,6 @@
 
       <div class="tools-band">
         <div class="wrap tools-grid tools-grid-fav">
-          <form id="form-cari" class="search-box" role="search" action="#produk">
-            <label for="cari-produk">Cari barang</label>
-            <div class="search-field">
-              <input type="search" id="cari-produk" name="q" placeholder="Cari barang… (misal: wajan, kaos)" autocomplete="off" enterkeyhint="search" aria-controls="daftar-produk">
-              <button type="button" id="btn-hapus-cari" class="search-clear" hidden aria-label="Hapus pencarian">
-                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
-                  <path d="M6.4 6.4 17.6 17.6M17.6 6.4 6.4 17.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-                </svg>
-              </button>
-            </div>
-          </form>
           <div class="tools-fav-row">
             <button type="button" id="btn-favorit" class="fav-filter" aria-pressed="false" aria-controls="daftar-produk">
               <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
@@ -320,6 +320,7 @@
           <a href="../kebijakan-privasi.html">Kebijakan Privasi</a>
         </nav>
         <p>© <span id="tahun"></span> Yeyen Muhidin · Pati</p>
+        <p class="photo-credit">Foto hero: Darina Belonogova via <a href="https://www.pexels.com/photo/asian-woman-taking-a-selfie-8788824/" rel="noopener">Pexels</a> (Pexels License, gratis dipakai).</p>
       </div>
     </footer>
 
@@ -342,7 +343,7 @@
     <script src="app.js" defer></script>
     <script src="paket.js" defer></script>
     <script src="pull-refresh.js" defer></script>
-    <script src="hero-birds.js" defer></script>
+    <script src="hijau.js" defer></script>
     <script src="track-affiliate.js" defer></script>
   </body>
 </html>
