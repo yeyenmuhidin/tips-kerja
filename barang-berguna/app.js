@@ -199,7 +199,11 @@
         : "";
     const kategori = inferCategory(item);
     const cat = kategori ? `<p class="card-cat">${escapeHtml(categoryLabel(kategori))}</p>` : "";
-    const badge = options.featured ? `<p class="card-badge">Pilihan</p>` : "";
+    const badge = options.featured
+      ? `<p class="card-badge">Pilihan</p>`
+      : options.badge
+        ? `<p class="card-badge">${escapeHtml(options.badge)}</p>`
+        : "";
     const shareText = filled
       ? `${item.nama || "Produk"} — ${rawLink}`
       : `${item.nama || "Produk"} — https://yeyenmuhidin.github.io/tips-kerja/barang-berguna/`;
@@ -357,7 +361,10 @@
   const renderShop = () => {
     const visible = filteredItems();
     if (productTitle) productTitle.textContent = state.favoritesOnly ? "Favorit saya" : "Semua rekomendasi";
-    if (featuredSection) featuredSection.hidden = state.favoritesOnly || Boolean(state.query.trim());
+    const hideExtra = state.favoritesOnly || Boolean(state.query.trim());
+    if (featuredSection) featuredSection.hidden = hideExtra;
+    const promoSection = document.getElementById("promo");
+    if (promoSection) promoSection.hidden = hideExtra;
     if (visible.length === 0) {
       if (state.favoritesOnly && favorites.size === 0) {
         shopRoot.innerHTML = `<div class="empty-favorit" role="status">
@@ -507,6 +514,10 @@
 
   syncSearchClear();
 
+  const notifyProductsReady = () => {
+    document.dispatchEvent(new CustomEvent("bb:products-ready", { detail: { items: state.items } }));
+  };
+
   const applyProducts = (data) => {
     const all = Array.isArray(data.produk) ? data.produk : [];
     state.items = all.filter(isRenderableProduct);
@@ -515,6 +526,7 @@
     if (window.BarangBergunaPaket && typeof window.BarangBergunaPaket.render === "function") {
       window.BarangBergunaPaket.render(state.items);
     }
+    notifyProductsReady();
   };
 
   loadJson("products.json")
@@ -528,6 +540,14 @@
   window.BarangBerguna = {
     refreshProducts: () => loadJson("products.json").then(applyProducts),
     getProducts: () => state.items,
-    categoryLabel
+    categoryLabel,
+    inferCategory,
+    formatRupiah,
+    escapeHtml,
+    isFilled,
+    hasPrice,
+    isProductImage,
+    renderList,
+    shopOptions
   };
 })();

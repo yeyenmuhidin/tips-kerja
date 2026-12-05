@@ -5,14 +5,38 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Rekomendasi barang berguna untuk pekerja pabrik dan keluarga. Setiap tombol mengarah ke Shopee. Halaman ini berisi link affiliate Shopee.">
     <meta name="theme-color" content="#1f7a4d">
+    <!-- PREVIEW: hapus meta robots noindex sebelum terbit ke main -->
+    <meta name="robots" content="noindex, nofollow">
     <title>Barang Berguna — Rekomendasi untuk Pekerja Pabrik &amp; Keluarga</title>
     <link rel="canonical" href="https://yeyenmuhidin.github.io/tips-kerja/barang-berguna/">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="icon.svg">
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Barang Berguna">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="artikel/artikel.css">
     <link rel="stylesheet" href="paket.css">
     <link rel="stylesheet" href="pull-refresh.css">
     <link rel="stylesheet" href="hijau.css">
+    <link rel="stylesheet" href="fitur-baru.css">
+    <script>
+      (function () {
+        try {
+          var k = "barangBergunaTema";
+          var t = localStorage.getItem(k);
+          if (t !== "light" && t !== "dark") {
+            t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          }
+          var r = document.documentElement;
+          r.setAttribute("data-theme", t);
+          r.style.colorScheme = t;
+          var m = document.querySelector('meta[name="theme-color"]');
+          if (m) m.setAttribute("content", t === "dark" ? "#0e1813" : "#1f7a4d");
+        } catch (e) {}
+      })();
+    </script>
     <meta property="og:title" content="Barang Berguna — Rekomendasi untuk Pekerja Pabrik &amp; Keluarga">
     <meta property="og:description" content="Rekomendasi barang berguna untuk pekerja pabrik dan keluarga. Setiap tombol mengarah ke Shopee.">
     <meta property="og:type" content="website">
@@ -81,6 +105,7 @@
     <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-C25Q0B5VDX');</script>
   </head>
   <body>
+    <p class="bb-preview-banner">Ini pratinjau fitur baru — belum tayang di situs utama. <a href="https://yeyenmuhidin.github.io/tips-kerja/barang-berguna/">Buka yang sekarang tayang</a></p>
     <a class="skip" href="#konten">Langsung ke isi</a>
 
     <header class="site-header hj-header">
@@ -111,6 +136,7 @@
         <nav class="hj-nav" aria-label="Menu utama">
           <ul>
             <li><a href="#pilihan">Pilihan</a></li>
+            <li><a href="#promo">Promo</a></li>
             <li><a href="#paket">Paket</a></li>
             <li><a href="#produk">Produk</a></li>
             <li><a href="digital.html">Digital</a></li>
@@ -118,6 +144,17 @@
             <li><a href="#tentang">Tentang</a></li>
           </ul>
         </nav>
+        <div class="hj-chrome">
+          <button type="button" id="btn-tema" class="btn-tema" aria-pressed="false" aria-label="Aktifkan mode gelap" title="Mode gelap">
+            <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+              <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M15.2 3.5A8.5 8.5 0 1 0 20.5 14 7 7 0 0 1 15.2 3.5z"/>
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+              <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 3v1.6M12 19.4V21M4.2 4.2l1.1 1.1M18.7 18.7l1.1 1.1M3 12h1.6M19.4 12H21M4.2 19.8l1.1-1.1M18.7 5.3l1.1-1.1"/>
+            </svg>
+          </button>
+        </div>
       </div>
     </header>
 
@@ -199,12 +236,29 @@
               </svg>
               <span id="fav-filter-label">Favorit saya (0)</span>
             </button>
+            <button type="button" id="btn-pasang" class="btn-pasang is-wide" hidden>
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+                <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 4v10m0 0 3.2-3.2M12 14 8.8 10.8"/>
+                <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M6 16.5V19a1.5 1.5 0 0 0 1.5 1.5h9A1.5 1.5 0 0 0 18 19v-2.5"/>
+              </svg>
+              <span class="btn-pasang-label">Pasang di HP</span>
+            </button>
             <p class="cross-link-inline">
               <a href="digital.html">Produk Digital Buatan Sendiri <span aria-hidden="true">→</span></a>
             </p>
           </div>
         </div>
       </div>
+
+      <section id="terakhir-dilihat" class="recent-section" hidden aria-labelledby="judul-terakhir">
+        <div class="wrap">
+          <div class="section-head section-head-row">
+            <h2 id="judul-terakhir">Terakhir Kamu Lihat</h2>
+            <button type="button" id="btn-hapus-terakhir" class="btn-text">Hapus riwayat</button>
+          </div>
+          <div id="daftar-terakhir" class="recent-row"></div>
+        </div>
+      </section>
 
       <section id="pilihan" class="featured" aria-labelledby="judul-pilihan">
         <div class="wrap">
@@ -218,6 +272,21 @@
         </div>
       </section>
 
+      <section id="promo" class="promo-section" aria-labelledby="judul-promo">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id="judul-promo">Promo Hari Ini</h2>
+            <p>Cek harga terbaru di Shopee. Harga di bawah adalah catatan, bisa berubah di Shopee.</p>
+            <p class="promo-timer">
+              <span>Berakhir dalam</span>
+              <span id="promo-countdown" role="timer" aria-live="off"></span>
+            </p>
+          </div>
+          <div id="daftar-promo" class="product-grid">
+            <p class="loading">Memuat promo hari ini…</p>
+          </div>
+        </div>
+      </section>
 
       <section id="paket" class="paket-section" aria-labelledby="judul-paket">
         <div class="wrap">
@@ -339,10 +408,17 @@
     </dialog>
 
 
+    <dialog id="dialog-pasang" class="pasang-dialog" aria-labelledby="judul-pasang">
+      <h2 id="judul-pasang">Pasang di HP</h2>
+      <p>Di iPhone atau iPad, buka halaman ini di Safari, ketuk tombol Bagikan, lalu pilih <strong>Tambah ke Layar Utama</strong>.</p>
+      <button type="button" id="btn-tutup-pasang" class="pasang-dialog-close">Mengerti</button>
+    </dialog>
+
     <script src="app.js" defer></script>
     <script src="paket.js" defer></script>
     <script src="pull-refresh.js" defer></script>
     <script src="hijau.js" defer></script>
     <script src="track-affiliate.js" defer></script>
+    <script src="fitur-baru.js" defer></script>
   </body>
 </html>
