@@ -309,13 +309,13 @@ p { text-wrap: pretty; }
 .field label { font-weight: 600; color: var(--ink); }
 .field .hint, .hint { font-size: 0.875rem; color: var(--muted); }
 .req { color: var(--accent-hover); font-weight: 700; }
-input[type="text"], input[type="search"], input[type="tel"], textarea {
+input[type="text"], input[type="search"], input[type="tel"], input[type="email"], select, textarea {
   font: inherit; font-size: 1rem; inline-size: 100%; max-inline-size: 100%; min-block-size: 3rem;
   padding: 0.6rem 0.8rem; border: 1px solid var(--field-line); border-radius: var(--r-s); background: var(--white); color: var(--ink);
 }
 textarea { min-block-size: 6.5rem; resize: vertical; }
-input:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
-input:user-invalid, textarea:user-invalid { border-color: var(--accent); }
+input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+input:user-invalid, select:user-invalid, textarea:user-invalid { border-color: var(--accent); }
 code { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; font-size: 0.9em; background: var(--tint); padding: 0.1rem 0.35rem; border-radius: 0.25rem; }
 
 .generator-shell { padding-block: 1.5rem 4rem; }
@@ -488,3 +488,69 @@ html.ads-enabled .ad-slot { display: grid; place-items: center; min-block-size: 
   .generator-shell, .generator-layout, .letter-panel { display: block; padding: 0; margin: 0; background: var(--white); box-shadow: none; border: 0; position: static; inline-size: auto; }
   .letter-preview { background: var(--white); border: 0; padding: 0; min-block-size: 0; font-size: 12pt; }
 }
+
+/* Local preview 6 Des 2026: price table and contact form on jasa.html */
+.price-table-wrap { overflow-x: auto; margin: 0 0 1.25rem; }
+.price-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.price-table th, .price-table td {
+  text-align: start;
+  padding: 0.7rem 0.55rem;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+.price-table th {
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+.price-table td:nth-child(2) {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  color: var(--accent-hover);
+  white-space: nowrap;
+}
+.price-table tbody tr:last-child th,
+.price-table tbody tr:last-child td { border-bottom: 0; }
+.package .price-lg { margin: 0.35rem 0 0.6rem; display: block; }
+.badge-local {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent-hover);
+  background: var(--accent-wash);
+  border-radius: var(--r-s);
+  padding: 0.2rem 0.5rem;
+  margin-block-end: 0.5rem;
+}
+
+.demo-visual-phone { aspect-ratio: 3 / 4; }
+.demo-visual-phone img { object-position: top center; }
+
+.contact-form-wrap { max-inline-size: 36rem; }
+.contact-form { margin: 0; }
+.contact-form .field { inline-size: 100%; }
+.contact-form input, .contact-form select, .contact-form textarea { max-inline-size: none; }
+.contact-form .hp {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.form-thanks {
+  display: none;
+  margin-block-start: 1.25rem;
+  padding: 1.1rem 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: var(--r-m);
+  background: var(--accent-wash);
+}
+#terkirim:target { display: block; }
+#terkirim:target h2 { margin: 0 0 0.4rem; font-size: 1.3rem; }
+#terkirim:target p { margin: 0; color: var(--ink-soft); }
+
+#pesan, #terkirim, #jasa-cv, #jasa-website { scroll-margin-top: calc(var(--header-h, 4.5rem) + 0.75rem); }
