@@ -2,6 +2,17 @@
   "panduan": "Ganti nilai 'link' di setiap produk dengan link affiliate Shopee kamu. Jangan hapus tanda kutip. Biarkan id, nama, ikon, warna, dan deskripsi kecuali kamu ingin mengubahnya. Contoh link: https://s.shopee.co.id/xxxx Kolom 'harga' hanya diisi angka rupiah dari data halaman Shopee (bukan tebakan). Kalau kosong, kartu menampilkan 'Cek harga'. Tandai paling banyak 4 produk dengan pilihan: true untuk 'Produk Pilihan Minggu Ini'.",
   "produk": [
     {
+      "id": "vr-box-3d-glasses",
+      "nama": "VR BOX - 3D Glasses / Smartphone Virtual Reality Kacamata 3D",
+      "ikon": "📱",
+      "warna": "#E8EEF6",
+      "kategori": "elektronik",
+      "deskripsi": "Kacamata VR buat nonton video 360 dan film 3D pakai HP. Cek ukuran HP yang cocok dan isi paket di Shopee sebelum beli.",
+      "link": "https://s.shopee.co.id/3LSye45cki",
+      "harga": 18667,
+      "image": "https://down-id.img.susercontent.com/file/ba9dde439ad37a7295957d7a4d3f6eb2"
+    },
+    {
       "id": "setelan-rayon-motif-one-set-kulot",
       "nama": "Setelan Rayon Motif One Set Kulot",
       "ikon": "👗",
