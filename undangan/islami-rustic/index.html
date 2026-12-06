@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#15251E">
+  <title>Undangan Pernikahan — Ibrahim &amp; Zahra</title>
+  <meta name="description" content="Undangan walimatul ursy Ibrahim Hakim dan Zahra Amani. Jumat, 16 April 2027, Pati.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,600;1,500&family=IBM+Plex+Sans:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400&display=swap">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%2315251E' width='32' height='32'/%3E%3Cpath fill='%23C4A35A' d='M16 4 L19 13 L28 16 L19 19 L16 28 L13 19 L4 16 L13 13 Z'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #ede4d4;
+      --bg-deep: #15251e;
+      --surface: #f6f0e4;
+      --ink: #15251e;
+      --muted: #4a534c;
+      --accent: #6b3a24;
+      --accent-hover: #542c1b;
+      --gold: #8c6d2e;
+      --gold-bright: #c4a35a;
+      --danger: #8b1e1e;
+      --ivory: #f6f0e4;
+      --shadow: 0 8px 24px rgba(21, 37, 30, 0.12);
+      --font-display: "EB Garamond", "Palatino Linotype", Palatino, serif;
+      --font-body: "IBM Plex Sans", "Segoe UI", sans-serif;
+      --font-arab: Amiri, "Noto Naskh Arabic", "Times New Roman", serif;
+      --radius: 2px;
+      --measure: 40rem;
+      --focus: 2px solid var(--gold);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { overflow-x: clip; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.6;
+      font-synthesis: none;
+    }
+    a { color: var(--accent); }
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+      outline: var(--focus); outline-offset: 3px;
+    }
+    img, svg { display: block; max-width: 100%; }
+    button, input, select, textarea { font: inherit; font-size: max(1rem, 1em); }
+    h1, h2, h3 {
+      font-family: var(--font-display);
+      font-weight: 600;
+      text-wrap: balance;
+      overflow-wrap: break-word;
+      letter-spacing: -0.015em;
+      line-height: 1.15;
+    }
+    p { text-wrap: pretty; }
+    .skip {
+      position: absolute; inset-inline-start: 16px; top: 16px;
+      background: var(--surface); color: var(--ink);
+      padding: 8px 16px; z-index: 20; transform: translateY(-200%);
+    }
+    .skip:focus { transform: none; }
+    .visually-hidden {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;
+    }
+
+    .geo-bg { position: relative; isolation: isolate; }
+    .geo-bg::before {
+      content: "";
+      position: absolute; inset: 0; z-index: -1; opacity: 0.07; pointer-events: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cpath fill='none' stroke='%238c6d2e' stroke-width='1' d='M32 4 L36 28 L60 32 L36 36 L32 60 L28 36 L4 32 L28 28 Z'/%3E%3C/svg%3E");
+      background-size: 64px 64px;
+    }
+
+    .sampul {
+      min-height: 100dvh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: max(24px, env(safe-area-inset-top)) 20px max(24px, env(safe-area-inset-bottom));
+      background: var(--bg-deep);
+      color: var(--ivory);
+      text-align: center;
+    }
+    .sampul[hidden] { display: none; }
+    .medali { margin-inline: auto; color: var(--gold-bright); }
+    .bismillah {
+      font-family: var(--font-arab);
+      font-size: clamp(1.5rem, 1.2rem + 2vw, 2rem);
+      line-height: 1.6;
+      margin: 20px 0 0;
+      color: var(--ivory);
+    }
+    .kicker { margin: 16px 0 0; font-size: 0.875rem; color: var(--gold-bright); }
+    .nama-pasangan {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: clamp(2.25rem, 1.5rem + 4.5vw, 3.25rem);
+      line-height: 1.1;
+      margin: 12px 0 0;
+      color: var(--ivory);
+    }
+    .dan {
+      display: block;
+      font-family: var(--font-display);
+      font-style: italic;
+      font-weight: 500;
+      font-size: 1.25rem;
+      color: var(--gold-bright);
+      margin: 2px 0;
+    }
+    .tanggal-sampul { margin: 16px 0 0; color: #d9d0bf; }
+    .tamu { margin: 28px 0 0; font-size: 0.875rem; color: #d9d0bf; line-height: 1.4; }
+    .tamu strong {
+      display: block; margin-top: 4px;
+      font-family: var(--font-display); font-size: 1.4rem; font-weight: 600; color: var(--ivory);
+      overflow-wrap: break-word;
+    }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 48px; padding: 12px 24px; border: 0;
+      border-radius: var(--radius);
+      background: var(--ivory); color: var(--bg-deep);
+      text-decoration: none; cursor: pointer; font-weight: 500;
+    }
+    .btn:hover { background: #e7dfcf; }
+    @media (hover: hover) and (pointer: fine) {
+      .btn { transition: background-color 150ms ease-out, transform 90ms ease-out; }
+      .btn:active { transform: scale(0.96); }
+    }
+    .btn-ghost {
+      background: transparent; color: var(--accent); border: 1px solid var(--accent);
+    }
+    .btn-ghost:hover { background: rgba(107, 58, 36, 0.08); }
+    .btn-block { width: 100%; }
+    .aksi-buka { margin-top: 28px; }
+
+    .page { display: none; }
+    .page.is-open { display: block; }
+    .wrap { width: min(100% - 32px, var(--measure)); margin-inline: auto; }
+    .bagian { padding-block: 64px; }
+    .bagian + .bagian { padding-top: 0; }
+    .judul-bagian {
+      font-size: clamp(1.5rem, 1.3rem + 1.2vw, 2rem);
+      margin: 0 0 24px;
+      text-align: center;
+    }
+
+    .pembuka { text-align: center; padding-top: 48px; }
+    .salam, .intro { margin: 16px auto 0; max-width: 38ch; }
+    .pasangan-detail { margin-top: 32px; }
+    .pasangan-detail .nama {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 1.3rem + 2vw, 2.25rem);
+      margin: 0;
+    }
+    .orang-tua { margin: 8px auto 0; color: var(--muted); font-size: 0.9375rem; max-width: 36ch; }
+
+    .kutipan {
+      width: min(100% - 32px, var(--measure));
+      margin: 0 auto;
+      background: var(--surface);
+      padding: 32px 24px;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+    .kutipan .arab {
+      font-family: var(--font-arab);
+      font-size: clamp(1.25rem, 1.1rem + 1vw, 1.6rem);
+      line-height: 2;
+      margin: 0;
+      color: var(--ink);
+    }
+    .kutipan .arti {
+      margin: 20px auto 0;
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 1.15rem;
+      line-height: 1.5;
+      max-width: 38ch;
+    }
+    .kutipan cite {
+      display: block; margin-top: 12px;
+      font-family: var(--font-body); font-style: normal;
+      font-size: 0.8125rem; color: var(--muted);
+    }
+
+    .acara-grid { display: grid; gap: 24px; }
+    @media (min-width: 40rem) {
+      .acara-grid { grid-template-columns: 1fr 1fr; }
+    }
+    .kartu-acara {
+      background: var(--surface);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      border-top: 3px solid var(--gold);
+    }
+    .kartu-acara h3 { margin: 0 0 16px; font-size: 1.5rem; color: var(--accent); }
+    .kartu-acara dl { margin: 0; }
+    .kartu-acara dt { font-size: 0.8125rem; color: var(--muted); margin-top: 12px; }
+    .kartu-acara dt:first-child { margin-top: 0; }
+    .kartu-acara dd { margin: 0; font-weight: 500; }
+    .alamat { white-space: pre-line; }
+
+    .hitung {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-top: 16px;
+    }
+    .hitung div {
+      background: var(--bg-deep);
+      color: var(--ivory);
+      text-align: center;
+      padding: 12px 4px;
+    }
+    .hitung b {
+      display: block;
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 1.2rem + 2vw, 2rem);
+      font-variant-numeric: tabular-nums;
+      font-weight: 600;
+      line-height: 1.1;
+    }
+    .hitung span { font-size: 0.75rem; color: #d9d0bf; }
+
+    .galeri-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    @media (min-width: 40rem) {
+      .galeri-grid { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    }
+    .galeri-item {
+      aspect-ratio: 1;
+      background: var(--surface);
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+    }
+    .galeri-item img { width: 100%; height: 100%; object-fit: cover; }
+    .galeri-item .slot { color: var(--muted); font-size: 0.8125rem; text-align: center; padding: 12px; }
+    .catatan-galeri { text-align: center; color: var(--muted); font-size: 0.8125rem; margin: 16px 0 0; }
+
+    form { display: grid; gap: 16px; }
+    .lapangan { display: grid; gap: 4px; }
+    .wajib { color: var(--accent); }
+    input[type="text"], input[type="number"], textarea, select {
+      width: 100%; min-height: 48px; padding: 12px;
+      border: 1px solid #5c635e; border-radius: var(--radius);
+      background: var(--surface); color: var(--ink); appearance: none;
+    }
+    textarea { min-height: 8rem; resize: vertical; }
+    fieldset { border: 1px solid #5c635e; border-radius: var(--radius); padding: 16px; margin: 0; background: var(--surface); }
+    legend { padding-inline: 8px; }
+    .pilihan { display: grid; gap: 12px; }
+    .pilihan label { display: flex; align-items: center; gap: 12px; min-height: 44px; cursor: pointer; }
+    input[type="radio"] { width: 1.15rem; height: 1.15rem; accent-color: var(--accent); }
+    .error { color: var(--danger); font-size: 0.875rem; margin: 0; min-height: 1.3em; }
+    input:user-invalid, textarea:user-invalid { border-color: var(--danger); }
+    .form-status { margin: 12px 0 0; font-size: 0.9375rem; }
+
+    .rekening {
+      background: var(--surface);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      display: grid;
+      gap: 12px;
+    }
+    .rekening + .rekening { margin-top: 16px; }
+    .rekening p { margin: 0; }
+    .rekening .bank { font-weight: 500; }
+    .rekening .nomor { font-variant-numeric: tabular-nums; font-size: 1.125rem; overflow-wrap: anywhere; }
+
+    .penutup { text-align: center; padding-bottom: calc(64px + 64px); }
+    .penutup p { margin: 12px auto 0; max-width: 38ch; }
+
+    .musik-btn {
+      position: fixed;
+      inset-inline-end: max(16px, env(safe-area-inset-right));
+      bottom: max(16px, env(safe-area-inset-bottom));
+      width: 48px; height: 48px; border-radius: 50%;
+      border: 1px solid var(--gold-bright);
+      background: var(--bg-deep); color: var(--ivory);
+      cursor: pointer; box-shadow: var(--shadow);
+      display: none; place-items: center; z-index: 8;
+    }
+    .musik-btn.is-on { display: grid; }
+    .musik-btn svg { width: 22px; height: 22px; }
+    footer {
+      text-align: center; font-size: 0.75rem; color: var(--muted);
+      padding: 24px 16px calc(32px + env(safe-area-inset-bottom));
+    }
+
+    /* Interior buttons use terracotta, not ivory-on-ivory */
+    .page .btn { background: var(--accent); color: var(--ivory); }
+    .page .btn:hover { background: var(--accent-hover); }
+    .page .btn-ghost { background: transparent; color: var(--accent); }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    }
+    @media (max-height: 40rem) {
+      .nama-pasangan { font-size: clamp(1.75rem, 1.4rem + 3vw, 2.5rem); }
+      .bismillah { font-size: 1.35rem; }
+    }
+  
+    .lencana-contoh {
+      position: fixed;
+      z-index: 20;
+      top: max(8px, env(safe-area-inset-top));
+      inset-inline-start: max(8px, env(safe-area-inset-left));
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 8px 12px;
+      background: #f6f0e4;
+      color: #15251e;
+      text-decoration: none;
+      font-size: 0.75rem;
+      line-height: 1.3;
+      border-radius: 2px;
+      box-shadow: 0 4px 16px rgba(21, 37, 30, 0.16);
+    }
+    .lencana-contoh:hover { text-decoration: underline; }
+    .lencana-contoh:focus-visible { outline: 2px solid #15251e; outline-offset: 3px; }
+</style>
+</head>
+<body class="geo-bg">
+    <a class="lencana-contoh" href="../">Contoh undangan · Pesan di Tips Kerja</a>
+<a class="skip" href="#isi">Lewati ke isi undangan</a>
+
+  <div class="sampul" id="sampul">
+    <div>
+      <svg class="medali" width="88" height="88" viewBox="0 0 88 88" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="1.2">
+          <polygon points="44,4 52,32 80,44 52,56 44,84 36,56 8,44 36,32"/>
+          <polygon points="44,12 62,18 74,36 74,52 62,70 44,76 26,70 14,52 14,36 26,18"/>
+          <circle cx="44" cy="44" r="10"/>
+        </g>
+        <circle cx="44" cy="44" r="3" fill="currentColor"/>
+      </svg>
+      <p class="bismillah" lang="ar" dir="rtl" data-text="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+      <p class="kicker">Walimatul ursy</p>
+      <h1 class="nama-pasangan">
+        <span data-text="pria.panggilan">Ibrahim</span>
+        <span class="dan">dan</span>
+        <span data-text="wanita.panggilan">Zahra</span>
+      </h1>
+      <p class="tanggal-sampul" data-text="tanggalTampil">Jumat, 16 April 2027</p>
+      <div class="tamu" id="tamu" hidden>
+        Kepada Yth.
+        <strong id="nama-tamu"></strong>
+      </div>
+      <div class="aksi-buka">
+        <button type="button" class="btn" id="buka">Buka undangan</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page" id="halaman">
+    <main id="isi">
+      <section class="bagian pembuka wrap">
+        <p class="salam" data-text="salam">Assalamu’alaikum warahmatullahi wabarakatuh</p>
+        <p class="intro" data-text="pengantar">Dengan memohon ridho Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri walimatul ursy putra-putri kami.</p>
+        <div class="pasangan-detail">
+          <h2 class="nama" data-text="pria.lengkap">Ibrahim Hakim</h2>
+          <p class="orang-tua" data-text="pria.orangTua">Putra dari Bapak Abdul Hakim dan Ibu Fatimah Azzahra</p>
+        </div>
+        <p class="dan" style="color: var(--gold); margin: 16px 0;">dan</p>
+        <div class="pasangan-detail" style="margin-top:0">
+          <h2 class="nama" data-text="wanita.lengkap">Zahra Amani</h2>
+          <p class="orang-tua" data-text="wanita.orangTua">Putri dari Bapak Yusuf Abdullah dan Ibu Maryam Hasanah</p>
+        </div>
+      </section>
+
+      <blockquote class="kutipan">
+        <p class="arab" lang="ar" dir="rtl" data-text="kutipan.arab">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p>
+        <p class="arti" data-text="kutipan.teks">“Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.”</p>
+        <cite data-text="kutipan.sumber">QS. Ar-Rum: 21</cite>
+      </blockquote>
+
+      <section class="bagian wrap" id="acara" aria-labelledby="judul-acara">
+        <h2 class="judul-bagian" id="judul-acara">Waktu dan tempat</h2>
+        <div class="acara-grid">
+          <article class="kartu-acara">
+            <h3 data-text="akad.judul">Akad nikah</h3>
+            <dl>
+              <dt>Hari</dt>
+              <dd data-text="akad.hariTanggal">Jumat, 16 April 2027</dd>
+              <dt>Pukul</dt>
+              <dd data-text="akad.waktu">08.00 WIB</dd>
+              <dt>Tempat</dt>
+              <dd data-text="akad.tempat">Masjid Agung Pati</dd>
+              <dt>Alamat</dt>
+              <dd class="alamat" data-text="akad.alamat">Jl. P. Sudirman No. 1, Pati, Jawa Tengah</dd>
+            </dl>
+            <p style="margin: 24px 0 0">
+              <a class="btn btn-ghost btn-block" data-href="akad.peta" href="https://maps.google.com/?q=Masjid+Agung+Pati" target="_blank" rel="noopener noreferrer">Lihat peta</a>
+            </p>
+          </article>
+          <article class="kartu-acara">
+            <h3 data-text="resepsi.judul">Walimah / resepsi</h3>
+            <dl>
+              <dt>Hari</dt>
+              <dd data-text="resepsi.hariTanggal">Jumat, 16 April 2027</dd>
+              <dt>Pukul</dt>
+              <dd data-text="resepsi.waktu">11.00–15.00 WIB</dd>
+              <dt>Tempat</dt>
+              <dd data-text="resepsi.tempat">Aula Masjid Agung Pati (contoh)</dd>
+              <dt>Alamat</dt>
+              <dd class="alamat" data-text="resepsi.alamat">Kompleks Masjid Agung, Pati, Jawa Tengah</dd>
+            </dl>
+            <p style="margin: 24px 0 0">
+              <a class="btn btn-ghost btn-block" data-href="resepsi.peta" href="https://maps.google.com/?q=Masjid+Agung+Pati" target="_blank" rel="noopener noreferrer">Lihat peta</a>
+            </p>
+          </article>
+        </div>
+        <div style="margin-top: 48px; text-align: center;">
+          <h3 class="judul-bagian" style="font-size: 1.5rem;">Menghitung hari</h3>
+          <div class="hitung" id="hitung" aria-live="polite">
+            <div><b data-unit="hari">0</b><span>hari</span></div>
+            <div><b data-unit="jam">0</b><span>jam</span></div>
+            <div><b data-unit="menit">0</b><span>menit</span></div>
+            <div><b data-unit="detik">0</b><span>detik</span></div>
+          </div>
+          <p class="visually-hidden" id="hitung-selesai" hidden>Acara telah berlangsung. Terima kasih.</p>
+        </div>
+      </section>
+
+      <section class="bagian wrap" id="galeri" aria-labelledby="judul-galeri">
+        <h2 class="judul-bagian" id="judul-galeri">Galeri</h2>
+        <div class="galeri-grid" id="galeri-grid"></div>
+        <p class="catatan-galeri">Ornamen geometris sebagai contoh — ganti dengan foto kalian di konfigurasi.</p>
+      </section>
+
+      <section class="bagian wrap" id="ucapan" aria-labelledby="judul-ucapan">
+        <h2 class="judul-bagian" id="judul-ucapan">Ucapan dan RSVP</h2>
+        <p style="text-align:center; margin: 0 0 24px; color: var(--muted);">Tuliskan konfirmasi kehadiran. Pesan akan terbuka di WhatsApp.</p>
+        <form id="form-rsvp" aria-labelledby="judul-ucapan">
+          <div class="lapangan">
+            <label for="nama">Nama <span class="wajib" aria-hidden="true">*</span></label>
+            <input id="nama" name="nama" type="text" autocomplete="name" required enterkeyhint="next">
+            <p class="error" id="err-nama" role="alert"></p>
+          </div>
+          <fieldset>
+            <legend>Kehadiran <span class="wajib" aria-hidden="true">*</span></legend>
+            <div class="pilihan">
+              <label><input type="radio" name="kehadiran" value="Hadir" required> Insya Allah hadir</label>
+              <label><input type="radio" name="kehadiran" value="Tidak dapat hadir"> Maaf, belum bisa hadir</label>
+            </div>
+          </fieldset>
+          <div class="lapangan">
+            <label for="jumlah">Jumlah tamu</label>
+            <input id="jumlah" name="jumlah" type="text" inputmode="numeric" pattern="[0-9]*" value="1" autocomplete="off">
+            <p class="error" id="err-jumlah" role="alert"></p>
+          </div>
+          <div class="lapangan">
+            <label for="pesan">Ucapan</label>
+            <textarea id="pesan" name="pesan" rows="4" enterkeyhint="done"></textarea>
+          </div>
+          <button type="submit" class="btn btn-block" id="kirim">Kirim via WhatsApp</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </section>
+
+      <section class="bagian wrap" id="amplop" aria-labelledby="judul-amplop">
+        <h2 class="judul-bagian" id="judul-amplop">Amplop digital</h2>
+        <p style="text-align:center; margin: 0 auto 24px; max-width: 38ch; color: var(--muted);">Doa restu Anda sudah cukup. Jika ingin mengirim hadiah, silakan gunakan rekening berikut.</p>
+        <div id="daftar-rekening"></div>
+      </section>
+
+      <section class="penutup wrap">
+        <p data-text="penutup">Merupakan suatu kehormatan apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu kepada kami.</p>
+        <p data-text="salamAkhir">Wassalamu’alaikum warahmatullahi wabarakatuh</p>
+        <p style="font-family: var(--font-display); font-size: 1.5rem; margin-top: 24px;">
+          <span data-text="pria.panggilan">Ibrahim</span> &amp; <span data-text="wanita.panggilan">Zahra</span>
+        </p>
+      </section>
+    </main>
+    <footer>Undangan digital · Pati</footer>
+  </div>
+
+  <button type="button" class="musik-btn" id="musik-btn" aria-pressed="false" aria-label="Putar musik" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
+      <path d="M9 18V6l12-2v12"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>
+    </svg>
+  </button>
+  <audio id="bgm" loop preload="none"></audio>
+
+  <script>
+  /* ============================================================
+     DATA UNDANGAN — edit bagian ini saja untuk klien baru
+     ============================================================ */
+  const UNDANGAN = {
+    pria: {
+      panggilan: "Ibrahim",
+      lengkap: "Ibrahim Hakim",
+      orangTua: "Putra dari Bapak Abdul Hakim dan Ibu Fatimah Azzahra"
+    },
+    wanita: {
+      panggilan: "Zahra",
+      lengkap: "Zahra Amani",
+      orangTua: "Putri dari Bapak Yusuf Abdullah dan Ibu Maryam Hasanah"
+    },
+    tanggalTampil: "Jumat, 16 April 2027",
+    countdownISO: "2027-04-16T08:00:00+07:00",
+    bismillah: "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+    salam: "Assalamu’alaikum warahmatullahi wabarakatuh",
+    pengantar: "Dengan memohon ridho Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri walimatul ursy putra-putri kami.",
+    kutipan: {
+      arab: "وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً",
+      teks: "“Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.”",
+      sumber: "QS. Ar-Rum: 21"
+    },
+    akad: {
+      judul: "Akad nikah",
+      hariTanggal: "Jumat, 16 April 2027",
+      waktu: "08.00 WIB",
+      tempat: "Masjid Agung Pati",
+      alamat: "Jl. P. Sudirman No. 1, Pati, Jawa Tengah",
+      peta: "https://maps.google.com/?q=Masjid+Agung+Pati"
+    },
+    resepsi: {
+      judul: "Walimah / resepsi",
+      hariTanggal: "Jumat, 16 April 2027",
+      waktu: "11.00–15.00 WIB",
+      tempat: "Aula Masjid Agung Pati (contoh)",
+      alamat: "Kompleks Masjid Agung, Pati, Jawa Tengah",
+      peta: "https://maps.google.com/?q=Masjid+Agung+Pati"
+    },
+    galeri: [
+      { jenis: "ornamen", motif: "bintang" },
+      { jenis: "ornamen", motif: "tezhip" },
+      { jenis: "foto", src: "", alt: "Foto 1 — tambahkan berkas di folder foto/" },
+      { jenis: "ornamen", motif: "khatam" },
+      { jenis: "foto", src: "", alt: "Foto 2 — tambahkan berkas di folder foto/" },
+      { jenis: "ornamen", motif: "bintang2" }
+    ],
+    whatsapp: "", /* kosong di demo — undangan asli memakai nomor mempelai */
+    rekening: [
+      { bank: "Bank Syariah Indonesia (contoh)", nama: "Ibrahim Hakim", nomor: "0000-0000-000" },
+      { bank: "Bank BCA (contoh)", nama: "Zahra Amani", nomor: "123-456-7890" }
+    ],
+    musik: "musik/bgm.mp3",
+    penutup: "Merupakan suatu kehormatan apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu kepada kami.",
+    salamAkhir: "Wassalamu’alaikum warahmatullahi wabarakatuh",
+    judulHalaman: "Undangan Pernikahan — Ibrahim & Zahra",
+    deskripsi: "Undangan walimatul ursy Ibrahim Hakim dan Zahra Amani. Jumat, 16 April 2027, Pati."
+  };
+
+  (function () {
+    const C = UNDANGAN;
+    const get = (path) => path.split(".").reduce((o, k) => (o == null ? o : o[k]), C);
+    document.querySelectorAll("[data-text]").forEach((el) => {
+      const v = get(el.dataset.text);
+      if (v != null) el.textContent = v;
+    });
+    document.querySelectorAll("[data-href]").forEach((el) => {
+      const v = get(el.dataset.href);
+      if (v) el.setAttribute("href", v);
+    });
+    if (C.judulHalaman) document.title = C.judulHalaman;
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc && C.deskripsi) metaDesc.setAttribute("content", C.deskripsi);
+
+    const kepada = new URLSearchParams(location.search).get("to");
+    if (kepada && kepada.trim()) {
+      document.getElementById("nama-tamu").textContent = kepada.trim();
+      document.getElementById("tamu").hidden = false;
+    }
+
+    if (new URLSearchParams(location.search).has("buka")) {
+      document.getElementById("sampul").hidden = true;
+      document.getElementById("halaman").classList.add("is-open");
+    }
+
+    const motifs = {
+      bintang: `<svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" fill="#15251e"/><g fill="none" stroke="#c4a35a" stroke-width="1.4"><polygon points="100,16 114,76 176,100 114,124 100,184 86,124 24,100 86,76"/><polygon points="100,40 140,52 164,92 164,124 140,164 100,176 60,164 36,124 36,92 60,52"/><circle cx="100" cy="100" r="18"/></g><circle cx="100" cy="100" r="5" fill="#c4a35a"/></svg>`,
+      tezhip: `<svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" fill="#f6f0e4"/><g fill="none" stroke="#8c6d2e" stroke-width="1.3"><rect x="24" y="24" width="152" height="152" transform="rotate(45 100 100)"/><rect x="48" y="48" width="104" height="104" transform="rotate(45 100 100)"/><circle cx="100" cy="100" r="28"/><circle cx="100" cy="100" r="10"/></g></svg>`,
+      khatam: `<svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" fill="#6b3a24"/><g fill="none" stroke="#f6f0e4" stroke-width="1.3"><rect x="48" y="48" width="104" height="104"/><rect x="48" y="48" width="104" height="104" transform="rotate(45 100 100)"/><circle cx="100" cy="100" r="22"/></g><circle cx="100" cy="100" r="5" fill="#c4a35a"/></svg>`,
+      bintang2: `<svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" fill="#ede4d4"/><g fill="none" stroke="#15251e" stroke-width="1.2"><path d="M100 10 L110 70 L170 60 L120 100 L170 140 L110 130 L100 190 L90 130 L30 140 L80 100 L30 60 L90 70 Z"/><circle cx="100" cy="100" r="24"/></g></svg>`
+    };
+
+    const grid = document.getElementById("galeri-grid");
+    (C.galeri || []).forEach((item) => {
+      const fig = document.createElement("figure");
+      fig.className = "galeri-item";
+      fig.style.margin = "0";
+      if (item.jenis === "foto" && item.src) {
+        const img = document.createElement("img");
+        img.src = item.src; img.alt = item.alt || ""; img.loading = "lazy";
+        img.width = 400; img.height = 400;
+        img.addEventListener("error", () => {
+          fig.innerHTML = "";
+          const s = document.createElement("p");
+          s.className = "slot";
+          s.textContent = item.alt || "Tambahkan foto di sini";
+          fig.appendChild(s);
+        });
+        fig.appendChild(img);
+      } else if (item.jenis === "foto") {
+        const s = document.createElement("p");
+        s.className = "slot";
+        s.textContent = item.alt || "Tambahkan foto di sini";
+        fig.appendChild(s);
+      } else {
+        fig.innerHTML = motifs[item.motif] || motifs.bintang;
+        fig.setAttribute("role", "img");
+        fig.setAttribute("aria-label", "Ornamen geometris");
+      }
+      grid.appendChild(fig);
+    });
+
+    const rekBox = document.getElementById("daftar-rekening");
+    (C.rekening || []).forEach((rek) => {
+      const art = document.createElement("article");
+      art.className = "rekening";
+      art.innerHTML = `<p class="bank"></p><p></p><p class="nomor"></p>`;
+      art.querySelector(".bank").textContent = rek.bank;
+      art.querySelectorAll("p")[1].textContent = "a.n. " + rek.nama;
+      art.querySelector(".nomor").textContent = rek.nomor;
+      const btn = document.createElement("button");
+      btn.type = "button"; btn.className = "btn btn-ghost";
+      btn.textContent = "Salin nomor rekening";
+      btn.addEventListener("click", async () => {
+        const raw = String(rek.nomor).replace(/[^\d]/g, "") || rek.nomor;
+        try {
+          await navigator.clipboard.writeText(raw);
+          const old = btn.textContent;
+          btn.textContent = "Tersalin";
+          setTimeout(() => { btn.textContent = old; }, 2500);
+        } catch (e) {
+          btn.textContent = "Gagal menyalin — salin manual";
+        }
+      });
+      art.appendChild(btn);
+      rekBox.appendChild(art);
+    });
+
+    function tick() {
+      const sisa = Math.max(0, new Date(C.countdownISO).getTime() - Date.now());
+      const set = (u, n) => { const el = document.querySelector('[data-unit="'+u+'"]'); if (el) el.textContent = String(n); };
+      set("hari", Math.floor(sisa / 86400000));
+      set("jam", Math.floor((sisa % 86400000) / 3600000));
+      set("menit", Math.floor((sisa % 3600000) / 60000));
+      set("detik", Math.floor((sisa % 60000) / 1000));
+      if (sisa === 0) document.getElementById("hitung-selesai").hidden = false;
+    }
+    tick(); setInterval(tick, 1000);
+
+    const audio = document.getElementById("bgm");
+    const musikBtn = document.getElementById("musik-btn");
+    let musikAda = false;
+    if (C.musik) {
+      fetch(C.musik, { method: "HEAD" }).then((res) => {
+        if (res.ok) { audio.src = C.musik; musikAda = true; }
+      }).catch(() => {});
+    }
+
+    document.getElementById("buka").addEventListener("click", () => {
+      document.getElementById("sampul").hidden = true;
+      document.getElementById("halaman").classList.add("is-open");
+      if (musikAda) {
+        musikBtn.hidden = false;
+        musikBtn.classList.add("is-on");
+        audio.play().then(() => {
+          musikBtn.setAttribute("aria-pressed", "true");
+          musikBtn.setAttribute("aria-label", "Hentikan musik");
+        }).catch(() => {});
+      }
+    });
+    musikBtn.addEventListener("click", () => {
+      if (audio.paused) {
+        audio.play();
+        musikBtn.setAttribute("aria-pressed", "true");
+        musikBtn.setAttribute("aria-label", "Hentikan musik");
+      } else {
+        audio.pause();
+        musikBtn.setAttribute("aria-pressed", "false");
+        musikBtn.setAttribute("aria-label", "Putar musik");
+      }
+    });
+
+    const form = document.getElementById("form-rsvp");
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const nama = form.nama.value.trim();
+      const kehadiran = (form.kehadiran.value || "").trim();
+      const jumlah = form.jumlah.value.trim();
+      const pesan = form.pesan.value.trim();
+      const errNama = document.getElementById("err-nama");
+      const errJumlah = document.getElementById("err-jumlah");
+      errNama.textContent = ""; errJumlah.textContent = "";
+      form.nama.removeAttribute("aria-invalid");
+      form.jumlah.removeAttribute("aria-invalid");
+      let firstBad = null;
+      if (!nama) { errNama.textContent = "Isi nama Anda."; form.nama.setAttribute("aria-invalid", "true"); firstBad = form.nama; }
+      if (!kehadiran) firstBad = firstBad || form.querySelector('input[name="kehadiran"]');
+      if (jumlah && !/^\d+$/.test(jumlah)) {
+        errJumlah.textContent = "Jumlah tamu cukup ditulis angka.";
+        form.jumlah.setAttribute("aria-invalid", "true");
+        firstBad = firstBad || form.jumlah;
+      }
+      if (firstBad) { firstBad.focus(); return; }
+      const baris = [
+        "Assalamu’alaikum, saya " + nama + ".",
+        "Kehadiran: " + kehadiran,
+        jumlah ? "Jumlah tamu: " + jumlah : "",
+        pesan ? "Ucapan: " + pesan : ""
+      ].filter(Boolean).join("\n");
+      const kirim = document.getElementById("kirim");
+      kirim.disabled = true;
+      document.getElementById("form-status").textContent = "Ini contoh undangan — di undangan asli, ucapan masuk ke WA mempelai";
+      setTimeout(() => { kirim.disabled = false; }, 1500);
+    });
+  })();
+  </script>
+</body>
+</html>
